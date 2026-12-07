@@ -1,0 +1,58 @@
+{
+  "version": "32.8.0",
+  "pages": [
+    {
+      "id": "kinestial-cu-page",
+      "name": "Casos de uso",
+      "cells": [
+        { "id": "1", "type": "layer" },
+
+        { "id": "act-especialista", "type": "node", "parent": "1", "label": "Especialista" },
+        { "id": "act-encargado", "type": "node", "parent": "1", "label": "Especialista encargado" },
+        { "id": "act-paciente", "type": "node", "parent": "1", "label": "Paciente" },
+
+        { "id": "gen-encargado", "type": "edge", "parent": "1", "source": "act-encargado", "target": "act-especialista", "label": "«generalización»" },
+
+        { "id": "sistema", "type": "node", "parent": "1", "label": "Kinestial" },
+
+        { "id": "cu-01", "type": "node", "parent": "sistema", "label": "CU-01&nbsp; &nbsp;Registrar paciente y habilitar su acceso" },
+        { "id": "cu-02", "type": "node", "parent": "sistema", "label": "CU-02&nbsp; &nbsp;Activar cuenta y acceder a la plataforma" },
+        { "id": "cu-03", "type": "node", "parent": "sistema", "label": "CU-03&nbsp; &nbsp;Preparar y calibrar la sesión de medición" },
+        { "id": "cu-04", "type": "node", "parent": "sistema", "label": "CU-04&nbsp; &nbsp;Ejecutar la sesión de medición" },
+        { "id": "cu-05", "type": "node", "parent": "sistema", "label": "CU-05&nbsp; &nbsp;Revisar la evolución del paciente" },
+        { "id": "cu-06", "type": "node", "parent": "sistema", "label": "CU-06&nbsp; &nbsp;Registrar y publicar la conclusión clínica" },
+        { "id": "cu-07", "type": "node", "parent": "sistema", "label": "CU-07&nbsp; &nbsp;Consultar el panel del paciente" },
+        { "id": "cu-08", "type": "node", "parent": "sistema", "label": "CU-08&nbsp; &nbsp;Asignar y revocar especialistas adyacentes" },
+        { "id": "cu-09", "type": "node", "parent": "sistema", "label": "CU-09&nbsp; &nbsp;Ajustar la configuración clínica del paciente" },
+
+        { "id": "inc-captura", "type": "node", "parent": "sistema", "label": "Capturar ángulo articular y velocidad del movimiento" },
+        { "id": "inc-representar", "type": "node", "parent": "sistema", "label": "Representar el movimiento en dos dimensiones" },
+        { "id": "inc-dificultad", "type": "node", "parent": "sistema", "label": "Señalar los tramos de dificultad del arco" },
+        { "id": "inc-almacenar", "type": "node", "parent": "sistema", "label": "Almacenar la sesión y su reconstrucción geométrica" },
+        { "id": "inc-notificar", "type": "node", "parent": "sistema", "label": "Notificar la modificación a los especialistas vinculados" },
+
+        { "id": "as-esp-cu01", "type": "edge", "parent": "1", "source": "act-especialista", "target": "cu-01" },
+        { "id": "as-esp-cu03", "type": "edge", "parent": "1", "source": "act-especialista", "target": "cu-03" },
+        { "id": "as-esp-cu04", "type": "edge", "parent": "1", "source": "act-especialista", "target": "cu-04" },
+        { "id": "as-esp-cu05", "type": "edge", "parent": "1", "source": "act-especialista", "target": "cu-05" },
+        { "id": "as-esp-cu06", "type": "edge", "parent": "1", "source": "act-especialista", "target": "cu-06" },
+        { "id": "as-esp-cu09", "type": "edge", "parent": "1", "source": "act-especialista", "target": "cu-09" },
+
+        { "id": "as-enc-cu08", "type": "edge", "parent": "1", "source": "act-encargado", "target": "cu-08" },
+
+        { "id": "as-pac-cu02", "type": "edge", "parent": "1", "source": "act-paciente", "target": "cu-02" },
+        { "id": "as-pac-cu04", "type": "edge", "parent": "1", "source": "act-paciente", "target": "cu-04" },
+        { "id": "as-pac-cu07", "type": "edge", "parent": "1", "source": "act-paciente", "target": "cu-07" },
+
+        { "id": "inc-cu04-captura", "type": "edge", "parent": "sistema", "source": "cu-04", "target": "inc-captura", "label": "«include»" },
+        { "id": "inc-cu04-representar", "type": "edge", "parent": "sistema", "source": "cu-04", "target": "inc-representar", "label": "«include»" },
+        { "id": "inc-cu04-dificultad", "type": "edge", "parent": "sistema", "source": "cu-04", "target": "inc-dificultad", "label": "«include»" },
+        { "id": "inc-cu04-almacenar", "type": "edge", "parent": "sistema", "source": "cu-04", "target": "inc-almacenar", "label": "«include»" },
+        { "id": "inc-cu09-notificar", "type": "edge", "parent": "sistema", "source": "cu-09", "target": "inc-notificar", "label": "«include»" },
+
+        { "id": "inc-cu05-representar", "type": "edge", "parent": "sistema", "source": "cu-05", "target": "inc-representar", "label": "«include»" },
+        { "id": "inc-cu07-representar", "type": "edge", "parent": "sistema", "source": "cu-07", "target": "inc-representar", "label": "«include»" }
+      ]
+    }
+  ]
+}
