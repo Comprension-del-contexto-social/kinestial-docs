@@ -1,0 +1,2923 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kinestial: anexos del informe de avance</title>
+<meta name="description" content="Anexos del informe de avance de Kinestial, ICC710 Comprensión del Contexto Social, Universidad de La Frontera, 2026.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%228%22%20fill%3D%22%2350ECCA%22%2F%3E%3Ctext%20x%3D%2216%22%20y%3D%2223%22%20font-family%3D%22Arial%22%20font-size%3D%2220%22%20font-weight%3D%22bold%22%20fill%3D%22%23134A3E%22%20text-anchor%3D%22middle%22%3EK%3C%2Ftext%3E%3C%2Fsvg%3E">
+<style>
+:root { --pagina: #EEF1F0; --superficie: #FFFFFF; --borde: #CFD6D4; --texto: #222323; --texto2: #616463; --marca-texto: #216F5E; --destacado: #134A3E; --info: #2C718C; --menta: #50ECCA; --azul: #50C0EC; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 16px; }
+body { margin: 0; background: var(--pagina); color: var(--texto); font: 16px/1.6 "Liberation Sans", Arial, Helvetica, sans-serif; }
+a { color: var(--info); }
+.barra { position: relative; background: var(--superficie); border-bottom: 1px solid var(--borde); padding: 18px 24px 14px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 16px; }
+.barra::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 5px; background: linear-gradient(90deg, var(--menta), var(--azul)); }
+.barra .marca { font-size: 20px; font-weight: bold; color: var(--destacado); }
+.barra .contexto { color: var(--texto2); }
+.layout { display: grid; grid-template-columns: 290px minmax(0, 1fr); gap: 24px; max-width: 1360px; margin: 0 auto; padding: 24px; }
+nav.indice { position: sticky; top: 24px; align-self: start; max-height: calc(100vh - 48px); overflow: auto; background: var(--superficie); border: 1px solid var(--borde); border-radius: 16px; padding: 16px 12px; }
+nav.indice p { margin: 0 8px 8px; font-weight: bold; color: var(--destacado); }
+nav.indice ol, .portada ol { list-style: none; margin: 0; padding: 0; }
+nav.indice a { display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 6px 8px; border-radius: 10px; color: var(--texto); text-decoration: none; font-size: 14.5px; line-height: 1.3; }
+nav.indice a:hover, nav.indice a:focus-visible { background: var(--pagina); }
+nav.indice .repo { display: block; margin: 12px 8px 0; font-size: 14px; }
+.letra { flex: none; display: inline-grid; place-items: center; width: 32px; height: 32px; border-radius: 8px; background: linear-gradient(180deg, #8AF3DC, var(--menta)); border: 1px solid #40C1A4; color: var(--destacado); font-weight: bold; }
+.tarjeta { background: var(--superficie); border: 1px solid var(--borde); border-radius: 16px; padding: 32px 40px; margin: 0 0 24px; box-shadow: 0 1px 3px rgba(34, 35, 35, 0.06); }
+.portada h1 { margin: 0 0 8px; font-size: 30px; line-height: 1.2; color: var(--destacado); }
+.portada .bajada { margin: 0 0 4px; font-size: 18px; color: var(--marca-texto); }
+.portada .curso { margin: 0 0 24px; color: var(--texto2); }
+.portada ol { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 12px; }
+.portada ol a { display: flex; gap: 12px; align-items: flex-start; min-height: 44px; padding: 14px 16px; border: 1px solid var(--borde); border-radius: 10px; text-decoration: none; color: var(--texto); background: linear-gradient(180deg, #FFFFFF, #F6F9F8); }
+.portada ol a:hover, .portada ol a:focus-visible { border-color: #40C1A4; }
+.portada ol strong { display: block; line-height: 1.35; }
+.portada ol small { display: block; color: var(--texto2); font-size: 14px; margin-top: 2px; }
+.portada .nota { margin: 24px 0 0; font-size: 14.5px; color: var(--texto2); }
+.anexo-cabecera { display: flex; align-items: center; gap: 14px; padding-bottom: 12px; border-bottom: 2px solid var(--borde); }
+.anexo-cabecera .letra { width: 44px; height: 44px; border-radius: 10px; font-size: 20px; }
+section.anexo .anexo-cabecera h1 { margin: 0; font-size: 24px; line-height: 1.25; color: var(--destacado); }
+p.fuente { margin: 10px 0 20px; font-size: 14.5px; color: var(--texto2); }
+.doc + .doc { margin-top: 40px; padding-top: 28px; border-top: 1px dashed var(--borde); }
+section.anexo h1 { font-size: 22px; color: var(--marca-texto); margin: 8px 0 12px; line-height: 1.3; }
+section.anexo h2 { font-size: 19px; color: var(--marca-texto); margin: 32px 0 10px; line-height: 1.3; }
+section.anexo h3 { font-size: 17px; margin: 24px 0 8px; }
+section.anexo h4 { font-size: 16px; margin: 20px 0 6px; }
+.tabla { overflow-x: auto; margin: 12px 0 20px; border: 1px solid var(--borde); border-radius: 8px; }
+table { border-collapse: collapse; width: 100%; font-size: 14.5px; line-height: 1.45; }
+th, td { border-bottom: 1px solid var(--borde); padding: 8px 12px; vertical-align: top; text-align: left; }
+th + th, td + td { border-left: 1px solid var(--borde); }
+tr:last-child td { border-bottom: none; }
+th { background: #E4F3F8; color: var(--destacado); }
+tbody tr:nth-child(even) td { background: #FAFBFB; }
+pre { overflow-x: auto; font-size: 13.5px; line-height: 1.45; background: #F6F8F8; padding: 12px 14px; border: 1px solid var(--borde); border-radius: 8px; }
+code { font-family: "Liberation Mono", "DejaVu Sans Mono", Consolas, monospace; font-size: 0.9em; }
+:not(pre) > code { background: #F1F4F3; padding: 1px 5px; border-radius: 4px; }
+blockquote { margin: 12px 0; padding: 8px 16px; border-left: 4px solid var(--azul); background: #F3F9FC; color: var(--texto); border-radius: 0 8px 8px 0; }
+hr { border: none; border-top: 1px solid var(--borde); margin: 24px 0; }
+figure { margin: 24px 0 28px; }
+figure.diagrama { text-align: center; }
+figure.diagrama img { display: block; margin: 0 auto; max-width: 100%; height: auto; padding: 12px; background: #FFFFFF; border: 1px solid var(--borde); border-radius: 12px; }
+figcaption { margin-top: 8px; font-size: 14.5px; color: var(--texto2); }
+figcaption .ampliar { white-space: nowrap; }
+.galeria { display: grid; grid-template-columns: repeat(auto-fill, minmax(380px, 1fr)); gap: 20px; }
+.galeria figure { margin: 0; }
+figure.captura img { display: block; width: 100%; height: auto; border: 1px solid var(--borde); border-radius: 10px; box-shadow: 0 2px 8px rgba(34, 35, 35, 0.12); }
+p.volver { margin: 32px 0 0; font-size: 14.5px; }
+p.volver a { display: inline-block; min-height: 44px; line-height: 44px; }
+footer { max-width: 1360px; margin: 0 auto; padding: 0 24px 32px; color: var(--texto2); font-size: 14px; }
+@media (max-width: 1050px) {
+  .layout { grid-template-columns: minmax(0, 1fr); padding: 12px; }
+  nav.indice { display: none; }
+  .tarjeta { padding: 22px 18px; }
+  .galeria { grid-template-columns: minmax(0, 1fr); }
+}
+@media print {
+  @page { size: A4; margin: 16mm 14mm; }
+  body { background: #FFFFFF; font-size: 10pt; line-height: 1.4; }
+  .barra, nav.indice, p.volver, figcaption .ampliar { display: none; }
+  .layout { display: block; padding: 0; max-width: none; }
+  .tarjeta { border: none; box-shadow: none; padding: 0; margin: 0; border-radius: 0; }
+  section.anexo { break-before: page; }
+  figure, tr, .galeria figure { break-inside: avoid; }
+  .galeria { display: block; }
+  .tabla { overflow: visible; border: none; }
+  th, td { border: 1px solid var(--borde); }
+  table { font-size: 8.8pt; }
+  pre { white-space: pre-wrap; font-size: 8.3pt; }
+  a { color: inherit; text-decoration: none; }
+}
+</style>
+</head>
+<body>
+<header class="barra"><span class="marca">Kinestial</span><span class="contexto">Anexos del informe de avance</span></header>
+<div class="layout">
+<nav class="indice" aria-label="Índice de anexos">
+<p>Anexos</p>
+<ol>
+<li><a href="#anexo-A"><span class="letra" aria-hidden="true">A</span><span>Especificación de requerimientos</span></a></li>
+<li><a href="#anexo-B"><span class="letra" aria-hidden="true">B</span><span>Casos de uso y diagrama</span></a></li>
+<li><a href="#anexo-C"><span class="letra" aria-hidden="true">C</span><span>Arquitectura, protocolo del sensor y decisiones técnicas</span></a></li>
+<li><a href="#anexo-D"><span class="letra" aria-hidden="true">D</span><span>Modelo de datos</span></a></li>
+<li><a href="#anexo-E"><span class="letra" aria-hidden="true">E</span><span>Contrato de API</span></a></li>
+<li><a href="#anexo-F"><span class="letra" aria-hidden="true">F</span><span>Planificación y carta Gantt</span></a></li>
+<li><a href="#anexo-G"><span class="letra" aria-hidden="true">G</span><span>Acta de la reunión con la contraparte del 5 de octubre de 2026</span></a></li>
+<li><a href="#anexo-H"><span class="letra" aria-hidden="true">H</span><span>Trazabilidad de requerimientos a pantallas</span></a></li>
+<li><a href="#anexo-I"><span class="letra" aria-hidden="true">I</span><span>Capturas del prototipo en Figma</span></a></li>
+<li><a href="#anexo-J"><span class="letra" aria-hidden="true">J</span><span>Registro de decisiones</span></a></li>
+</ol>
+<a class="repo" href="https://github.com/Comprension-del-contexto-social/kinestial-docs">Repositorio kinestial-docs</a>
+</nav>
+<main>
+<section class="portada tarjeta" id="inicio">
+<h1>Anexos del informe de avance</h1>
+<p class="bajada">Kinestial: seguimiento cuantitativo del rango de movimiento en rehabilitación por traumatismo</p>
+<p class="curso">ICC710 Comprensión del Contexto Social, Universidad de La Frontera. 7 de diciembre de 2026.</p>
+<ol>
+<li><a href="#anexo-A"><span class="letra" aria-hidden="true">A</span><span><strong>Anexo A. Especificación de requerimientos</strong><small>RF-01 a RF-11 y RNF-01 a RNF-08, con criterios de verificación</small></span></a></li>
+<li><a href="#anexo-B"><span class="letra" aria-hidden="true">B</span><span><strong>Anexo B. Casos de uso y diagrama</strong><small>Actores, nueve casos de uso y pantallas</small></span></a></li>
+<li><a href="#anexo-C"><span class="letra" aria-hidden="true">C</span><span><strong>Anexo C. Arquitectura, protocolo del sensor y decisiones técnicas</strong><small>Componentes, flujo de una sesión y ADR 0001</small></span></a></li>
+<li><a href="#anexo-D"><span class="letra" aria-hidden="true">D</span><span><strong>Anexo D. Modelo de datos</strong><small>Esquemas identidad y movimiento</small></span></a></li>
+<li><a href="#anexo-E"><span class="letra" aria-hidden="true">E</span><span><strong>Anexo E. Contrato de API</strong><small>Recursos, permisos y errores</small></span></a></li>
+<li><a href="#anexo-F"><span class="letra" aria-hidden="true">F</span><span><strong>Anexo F. Planificación y carta Gantt</strong><small>Hitos, fases, tareas y riesgos</small></span></a></li>
+<li><a href="#anexo-G"><span class="letra" aria-hidden="true">G</span><span><strong>Anexo G. Acta de la reunión con la contraparte del 5 de octubre de 2026</strong><small>Validación con la contraparte clínica</small></span></a></li>
+<li><a href="#anexo-H"><span class="letra" aria-hidden="true">H</span><span><strong>Anexo H. Trazabilidad de requerimientos a pantallas</strong><small>Qué pantalla cubre cada requerimiento</small></span></a></li>
+<li><a href="#anexo-I"><span class="letra" aria-hidden="true">I</span><span><strong>Anexo I. Capturas del prototipo en Figma</strong><small>Quince pantallas del prototipo de octubre</small></span></a></li>
+<li><a href="#anexo-J"><span class="letra" aria-hidden="true">J</span><span><strong>Anexo J. Registro de decisiones</strong><small>Decisiones D1 a D8 tras la validación</small></span></a></li>
+</ol>
+<p class="nota">Cada anexo reproduce un documento del <a href="https://github.com/Comprension-del-contexto-social/kinestial-docs">repositorio kinestial-docs</a> (versión 4b7f245). Los diagramas se redibujaron a partir de los diagramas de cada documento, sin cambiar su contenido; cada uno se abre en tamaño completo al hacer clic.</p>
+</section>
+<section class="anexo tarjeta" id="anexo-A" aria-labelledby="titulo-A">
+<header class="anexo-cabecera"><span class="letra" aria-hidden="true">A</span><h1 id="titulo-A">Anexo A. Especificación de requerimientos</h1></header>
+<p class="fuente">Fuente: repositorio kinestial-docs, <a href="https://github.com/Comprension-del-contexto-social/kinestial-docs/blob/main/requerimientos.md">requerimientos.md</a>.</p>
+<div class="doc"><h1>Kinestial: Especificación de requerimientos</h1>
+<p>Fuente de verdad del proyecto. Entregado como Actividad 6 de ICC710.
+Integrantes: Daniel Palma, Rocío Pérez, Fernando Jélvez.</p>
+<h2>Contenido</h2>
+<ol>
+<li>Actores</li>
+<li>Definiciones operacionales</li>
+<li>Requerimientos funcionales</li>
+<li>Requerimientos no funcionales</li>
+<li>Correspondencia entre requerimientos y problemática social</li>
+<li>Requerimientos de inclusión y ética</li>
+</ol>
+<hr>
+<h2>1. Actores</h2>
+<div class="tabla"><table>
+<thead>
+<tr>
+<th>Actor</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Especialista</strong></td>
+<td>Profesional que inscribe pacientes, prepara y ejecuta sesiones, redacta notas y emite las interpretaciones clínicas. Puede ser de cualquier disciplina; el sistema no asume una especialidad específica.</td>
+</tr>
+<tr>
+<td><strong>Especialista encargado</strong></td>
+<td>El especialista responsable de un paciente, en relación uno a uno. Asigna a los adyacentes y es el titular del seguimiento.</td>
+</tr>
+<tr>
+<td><strong>Especialista adyacente</strong></td>
+<td>Profesional asociado a un encargado, con acceso al seguimiento de sus pacientes. Aporta notas desde su propia especialidad.</td>
+</tr>
+<tr>
+<td><strong>Paciente</strong></td>
+<td>Persona en proceso de recuperación por traumatismo. Puede ser de cualquier edad o condición: niños, adultos mayores, personas en el espectro autista, o incluso un especialista respecto de sí mismo.</td>
+</tr>
+<tr>
+<td><strong>Sistema</strong></td>
+<td>Captura, calcula, consolida y presenta. No genera interpretaciones.</td>
+</tr>
+</tbody></table></div>
+<hr>
+<h2>2. Definiciones operacionales</h2>
+<div class="tabla"><table>
+<thead>
+<tr>
+<th>Término</th>
+<th>Definición</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Instrumento de referencia</strong></td>
+<td>Goniómetro universal operado por un especialista, medición única por evaluador.</td>
+</tr>
+<tr>
+<td><strong>Tramo de dificultad</strong></td>
+<td>Segmento de 10° del arco en que: (1) el tiempo de permanencia supera 2 veces la mediana de los demás tramos del mismo arco, o (2) la velocidad angular cae bajo el 40% de la velocidad media del movimiento durante al menos 300 ms. Ambos factores son parámetros configurables.</td>
+</tr>
+<tr>
+<td><strong>Cambio mínimo detectable</strong></td>
+<td>Variación igual o superior al rango de incertidumbre declarado de la medición (RNF-01).</td>
+</tr>
+<tr>
+<td><strong>Estancamiento</strong></td>
+<td>Ausencia de cambio detectable en el ángulo máximo durante N sesiones consecutivas, siendo N configurable por el especialista encargado para el paciente correspondiente, con valor inicial de 3 sesiones.</td>
+</tr>
+<tr>
+<td><strong>Retroceso sostenido</strong></td>
+<td>Disminución detectable del ángulo máximo en 2 o más sesiones consecutivas.</td>
+</tr>
+<tr>
+<td><strong>Adherencia</strong></td>
+<td>Cociente entre sesiones efectivamente realizadas y sesiones indicadas en el periodo de evaluación vigente.</td>
+</tr>
+<tr>
+<td><strong>Rango objetivo</strong></td>
+<td>Rango articular que el especialista define como criterio de alta para ese paciente. Se considera alcanzado cuando el paciente lo logra en 2 sesiones consecutivas.</td>
+</tr>
+<tr>
+<td><strong>Sesión completa</strong></td>
+<td>Sesión en que se capturaron todas las repeticiones configuradas sin pérdida de señal superior al 10% del tiempo de captura.</td>
+</tr>
+<tr>
+<td><strong>Reconstrucción geométrica</strong></td>
+<td>Representación del movimiento compuesta por segmentos, vértices articulares y ángulos, derivada de la serie de puntos corporales. Constituye la única forma visual que el sistema almacena y presenta; no contiene imagen de la persona.</td>
+</tr>
+<tr>
+<td><strong>Dispositivo de captura</strong></td>
+<td>Equipo que provee la imagen para la estimación de poses. Puede ser una cámara web conectada al equipo del especialista o un teléfono vinculado por red local. La estimación se ejecuta en el dispositivo; el sistema recibe únicamente la serie de puntos corporales, a partir de la cual genera la reconstrucción geométrica.</td>
+</tr>
+</tbody></table></div>
+<hr>
+<h2>3. Requerimientos funcionales</h2>
+<div class="tabla"><table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Requerimiento</th>
+<th>Actor</th>
+<th>Criterio de verificación</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>RF-01</strong></td>
+<td>Registrar un paciente con su identificador interno y su consentimiento informado, y habilitar su acceso mediante una credencial de un solo uso, sin exponer datos identificables en el repositorio de movimiento ni entre instituciones</td>
+<td>Especialista</td>
+<td>Creada una ficha, el repositorio de movimiento no contiene nombre ni RUT. La credencial es válida una sola vez y caduca a los 7 días. Sin consentimiento registrado, toda captura queda bloqueada.</td>
+</tr>
+<tr>
+<td><strong>RF-02</strong></td>
+<td>Preparar la sesión de medición configurando articulación, tipo de movimiento, repeticiones, parámetros de captura y el rango objetivo que define el criterio de alta; vincular el dispositivo de captura y calibrar éste y el sensor inercial antes de iniciar</td>
+<td>Especialista</td>
+<td>El botón de iniciar permanece deshabilitado mientras el dispositivo de captura no esté vinculado y con encuadre validado, o mientras cualquiera de los dos instrumentos no tenga calibración válida. La configuración de la sesión anterior se precarga.</td>
+</tr>
+<tr>
+<td><strong>RF-03</strong></td>
+<td>Capturar de forma continua el ángulo articular mediante estimación de poses y la velocidad del movimiento mediante el sensor inercial, sincronizando ambas fuentes</td>
+<td>Sistema</td>
+<td>Ambas series comparten una misma base temporal con desviación máxima de 100 ms. La captura sostiene la frecuencia de muestreo configurada durante toda la sesión.</td>
+</tr>
+<tr>
+<td><strong>RF-04</strong></td>
+<td>Representar el movimiento capturado en dos dimensiones, tanto durante la sesión en aproximación de tiempo real como en la revisión posterior</td>
+<td>Sistema</td>
+<td>La representación se renderiza sin WebGL. La misma serie produce la misma representación en vivo y en revisión.</td>
+</tr>
+<tr>
+<td><strong>RF-05</strong></td>
+<td>Señalar visualmente los tramos del arco donde se detecta dificultad, contrastando el movimiento observado contra la referencia de pose objetivo definida para el paciente</td>
+<td>Sistema</td>
+<td>Dada una serie con un tramo que cumple la definición de tramo de dificultad, el sistema lo marca; dada una serie uniforme, no marca ninguno.</td>
+</tr>
+<tr>
+<td><strong>RF-06</strong></td>
+<td>Almacenar la sesión al finalizar con sus métricas agregadas, la serie de movimiento y los datos obtenidos de la captura junto a su reconstrucción geométrica</td>
+<td>Sistema</td>
+<td>Finalizada la sesión, los cuatro conjuntos son recuperables y permiten regenerar la reconstrucción geométrica y recalcular las métricas a partir de los datos de captura.</td>
+</tr>
+<tr>
+<td><strong>RF-07</strong></td>
+<td>Consolidar el historial del paciente y presentar la comparación de métricas entre sesiones, señalando estancamientos o retrocesos sostenidos, junto a las notas registradas en el periodo</td>
+<td>Sistema, Especialista</td>
+<td>Con dos o más sesiones, el sistema muestra la variación y la rotula según el cambio mínimo detectable. Cumplidas las condiciones de estancamiento o retroceso, emite la señal correspondiente.</td>
+</tr>
+<tr>
+<td><strong>RF-08</strong></td>
+<td>Registrar las conclusiones clínicas de los especialistas tratantes, aisladas o adheridas a la del encargado e identificadas por su especialidad, y publicarlas en el panel del paciente junto a la evidencia que las respalda y su historial</td>
+<td>Especialista, Sistema</td>
+<td>Toda conclusión publicada muestra autor, especialidad y fecha. Una conclusión en borrador no aparece en el panel del paciente. El panel muestra las conclusiones de todos los especialistas tratantes.</td>
+</tr>
+<tr>
+<td><strong>RF-09</strong></td>
+<td>Registrar y visualizar la adherencia del paciente al tratamiento indicado</td>
+<td>Sistema, Paciente</td>
+<td>El indicador corresponde al cociente definido en la sección 2. Desactivado por el especialista, el bloque no se renderiza en el panel del paciente.</td>
+</tr>
+<tr>
+<td><strong>RF-10</strong></td>
+<td>Asignar y revocar especialistas adyacentes sobre los pacientes a cargo, habilitando o retirando su acceso al seguimiento</td>
+<td>Especialista encargado</td>
+<td>Asignado un adyacente, este accede a los pacientes del encargado. Revocado, pierde el acceso de inmediato sin que se alteren las conclusiones que ya había registrado.</td>
+</tr>
+<tr>
+<td><strong>RF-11</strong></td>
+<td>Notificar a los especialistas vinculados cuando se modifica la configuración clínica de un paciente, permitiéndoles solicitar su revisión</td>
+<td>Sistema, Especialista</td>
+<td>Modificado un umbral o un objetivo, los demás especialistas vinculados reciben la notificación con autor y fecha, y disponen de la acción de solicitar revisión.</td>
+</tr>
+</tbody></table></div>
+<hr>
+<h2>4. Requerimientos no funcionales</h2>
+<div class="tabla"><table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Categoría</th>
+<th>Requerimiento</th>
+<th>Criterio de verificación</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>RNF-01</strong></td>
+<td>Validez metrológica</td>
+<td>El error de la medición angular no supera ±5° respecto del instrumento de referencia. Toda medición se presenta acompañada de su rango de incertidumbre, y el sistema no señala como avance ni retroceso una variación inferior a ese rango; por debajo de ese umbral informa &quot;sin cambio detectable&quot;.</td>
+<td>Contraste contra goniómetro en una muestra de mediciones: el 95% de las diferencias cae dentro de ±5°. Ninguna interfaz muestra un valor angular sin su rango.</td>
+</tr>
+<tr>
+<td><strong>RNF-02</strong></td>
+<td>Desempeño</td>
+<td>La desincronización entre el movimiento y su representación visual se mantiene bajo 500 ms, con una frecuencia de muestreo suficiente para reconstruir el arco de movimiento. La lectura de los datos ocurre al revisar la sesión y no durante su ejecución, por lo que la latencia no constituye una restricción crítica del sistema.</td>
+<td>Medición de extremo a extremo con marca temporal en origen y en render.</td>
+</tr>
+<tr>
+<td><strong>RNF-03</strong></td>
+<td>Protección de datos</td>
+<td>El tratamiento de los datos cumple los estándares de la Ley 21.719, incluidos los mecanismos operativos para el ejercicio de derechos de acceso, rectificación, supresión, oposición y portabilidad. El acceso y el contenido mostrado se diferencian según el rol de quien usa la plataforma, y los datos de movimiento se almacenan separados de la identidad del paciente y cifrados en tránsito. Los datos de un paciente son accesibles únicamente dentro de la institución que los generó; su transferencia a otra institución ocurre sólo mediante exportación explícita generada por un especialista. La estimación de poses se ejecuta en el dispositivo de captura. El sistema almacena únicamente la serie de puntos corporales y la reconstrucción geométrica derivada de ella; en ningún caso almacena ni retransmite la imagen de video capturada.</td>
+<td>Cada derecho ARSOP tiene una operación disponible en la interfaz. Un especialista de otra institución no obtiene datos del paciente por ninguna ruta. Todo el tráfico va sobre TLS. Finalizada una sesión, no existe registro de video en el sistema. Las capturas almacenadas corresponden exclusivamente a reconstrucciones geométricas.</td>
+</tr>
+<tr>
+<td><strong>RNF-04</strong></td>
+<td>Accesibilidad y continuidad operativa</td>
+<td>La representación del movimiento es bidimensional y no requiere WebGL, por lo que opera en equipos de bajas prestaciones. El sistema reduce de forma controlada el acceso a funciones de visualización ante falta de conectividad, mediante muestreo de capturas y sincronización posterior.</td>
+<td>El panel del paciente carga y es operable con WebGL deshabilitado. Sin conectividad, la captura continúa en local y se sincroniza al restablecerse, sin pérdida de datos. Contraste de texto mínimo 4.5:1; cuerpo de texto del panel del paciente no inferior a 16 px; áreas interactivas no inferiores a 44 px.</td>
+</tr>
+<tr>
+<td><strong>RNF-05</strong></td>
+<td>Eficiencia clínica</td>
+<td>Configurar e iniciar una sesión no toma más de 2 minutos al especialista. Registrar una conclusión clínica no toma más de 1 minuto.</td>
+<td>Medición cronometrada con tres usuarios sobre el prototipo, desde la apertura de la pantalla hasta la acción final.</td>
+</tr>
+<tr>
+<td><strong>RNF-06</strong></td>
+<td>No interpretación</td>
+<td>El sistema no genera, sugiere ni redacta interpretaciones del estado o la evolución del paciente. Toda conclusión mostrada proviene de un especialista identificado, con su especialidad visible. Ningún texto de la interfaz usa terminología diagnóstica ni connotaciones de fracaso.</td>
+<td>Revisión de todos los textos de interfaz: ninguno emite juicio sobre el paciente. Los campos de conclusión se presentan vacíos, sin texto sugerido. Ninguna conclusión aparece sin autor.</td>
+</tr>
+<tr>
+<td><strong>RNF-07</strong></td>
+<td>Trazabilidad</td>
+<td>Toda medición registra fecha, articulación, movimiento, versión del algoritmo de cálculo y el especialista responsable de la sesión. Se registra además qué especialista accedió a qué ficha y cuándo.</td>
+<td>Cualquier medición almacenada permite recuperar los cinco campos. El registro de accesos es consultable.</td>
+</tr>
+<tr>
+<td><strong>RNF-08</strong></td>
+<td>Adaptabilidad clínica</td>
+<td>Los umbrales de alerta y los objetivos de adherencia son ajustables por paciente y no vienen fijos de fábrica. Toda configuración clínica registra qué especialista la estableció y cuándo. El especialista puede desactivar el indicador de adherencia cuando lo estime inconveniente.</td>
+<td>Dos pacientes distintos admiten umbrales distintos. Toda configuración muestra autor y fecha.</td>
+</tr>
+</tbody></table></div>
+<hr>
+<h2>5. Correspondencia entre requerimientos y problemática social</h2>
+<p>La problemática abordada establece que, en pacientes con debilidad para ejecutar determinados movimientos, resulta difícil identificar con precisión en qué punto del recorrido se origina la dificultad. Los requerimientos críticos de esta especificación responden a esa condición y a las barreras de acceso, continuidad y protección que la rodean.</p>
+<p><strong>RF-03 y RNF-01: Objetivación de una medición hoy subjetiva.</strong>
+La evaluación del rango de movimiento depende actualmente de la observación visual directa o del goniómetro manual, instrumentos cuya lectura varía según la pericia del evaluador y que entregan un único valor por sesión. La captura continua mediante estimación de poses sustituye ese valor aislado por una serie reproducible, independiente del operador. El margen declarado de ±5° y la obligación de presentar toda medición con su rango de incertidumbre delimitan explícitamente el alcance de lo que el instrumento puede afirmar, evitando atribuir al dato una exactitud que no posee.</p>
+<p><strong>RF-05: Identificación del punto de dificultad en el arco.</strong>
+Constituye la respuesta directa al enunciado de la problemática. El instrumento tradicional informa el ángulo máximo alcanzado, pero no el punto en que se produjo el bloqueo o la compensación. Al señalar los tramos del arco donde se detecta dificultad, el sistema transforma una magnitud escalar en una trayectoria interpretable, que es la información requerida para orientar la intervención terapéutica.</p>
+<p><strong>RF-07: Continuidad del seguimiento.</strong>
+El sistema de salud chileno mantiene más de dos millones de personas en lista de espera por consulta de especialidad, condición que convierte el tiempo profesional en un recurso escaso. La consolidación del historial y la señalización de estancamientos o retrocesos sostenidos permiten que el especialista disponga del estado del proceso al iniciar la sesión, en lugar de reconstruirlo a partir de registros parciales o de la memoria de la atención anterior.</p>
+<p><strong>RF-08 y RF-09: Adherencia al tratamiento.</strong>
+La literatura estima la no adherencia a programas de ejercicio domiciliario hasta en un 50%, y asocia ese comportamiento, entre otros factores, a la ausencia de evidencia perceptible de progreso. Actualmente la interpretación clínica se comunica de forma verbal y no queda registrada para el paciente. La publicación de la conclusión del especialista junto a la evidencia que la respalda otorga continuidad a esa comunicación más allá del momento de la consulta, y el indicador de adherencia expone el cumplimiento del tratamiento como dato objetivo y no como valoración del paciente.</p>
+<p><strong>RF-01 y RNF-03: Protección de datos de salud.</strong>
+Los datos tratados corresponden a información de salud de personas naturales, categoría sujeta al régimen más estricto de la Ley 21.719. La separación estructural entre la identidad del paciente y el repositorio de movimiento implica que un acceso no autorizado a este último no permite identificar a persona alguna. El aislamiento entre instituciones responde a antecedentes documentados de transferencia indebida de información en el sector salud, y restringe la circulación de los datos a una exportación explícita generada por un especialista.</p>
+<p><strong>RNF-04: Prevención de la exclusión del beneficiario previsto.</strong>
+El III Estudio Nacional de la Discapacidad establece que el 17,6% de la población adulta del país se encuentra en situación de discapacidad, proporción que asciende al 22% en la Región de La Araucanía, y que la prevalencia se concentra en los quintiles de menores ingresos. Una solución que exigiera equipamiento reciente, capacidad de procesamiento gráfico o conectividad permanente excluiría precisamente a la población que presenta mayor necesidad. La representación bidimensional sin requerimiento de WebGL y la degradación controlada ante falta de conectividad mantienen el sistema operativo en condiciones de infraestructura limitada.</p>
+<p><strong>RNF-06: Preservación del criterio profesional.</strong>
+La atribución de interpretaciones clínicas a un sistema automatizado desplazaría la responsabilidad profesional hacia el software y le otorgaría una autoridad que su precisión instrumental no respalda. El sistema describe y cuantifica; la interpretación corresponde en todos los casos a un especialista identificado.</p>
+<hr>
+<h2>6. Requerimientos de inclusión y ética</h2>
+<p>Los siguientes requerimientos no funcionales determinan las condiciones bajo las cuales la solución resulta inclusiva y éticamente admisible. No constituyen controles independientes, sino un conjunto articulado que define el modo en que el sistema trata a las personas sobre las que opera.</p>
+<p><strong>RNF-03. Protección de datos.</strong>
+Establece qué información se almacena, quién accede a ella, bajo qué separación estructural respecto de la identidad del titular y mediante qué mecanismos este ejerce sus derechos de acceso, rectificación, supresión, oposición y portabilidad. Delimita asimismo el ámbito institucional de los datos, impidiendo su circulación entre entidades sin una acción explícita de un profesional responsable.</p>
+<p><strong>RNF-04. Accesibilidad y continuidad operativa.</strong>
+Garantiza que las condiciones técnicas de operación no determinen quién puede beneficiarse del sistema. Comprende la independencia respecto de capacidades gráficas avanzadas, el funcionamiento ante conectividad intermitente y los parámetros de legibilidad e interacción exigibles para usuarios de edad avanzada o con limitaciones funcionales.</p>
+<p><strong>RNF-06. No interpretación.</strong>
+Fija el límite entre la función del sistema y la del profesional. El sistema no emite juicios sobre el estado o la evolución del paciente, no sugiere ni redacta contenido interpretativo, y toda conclusión presentada se atribuye a un especialista identificado con su especialidad visible. El lenguaje de la interfaz excluye terminología diagnóstica y cualquier formulación que connote fracaso.</p>
+<p><strong>RNF-08. Adaptabilidad clínica.</strong>
+Impide que los parámetros de evaluación queden fijados de fábrica y, con ello, que la norma del sistema sea definida por la población con que fue calibrado. Los umbrales y objetivos se ajustan por paciente bajo autoría registrada, y el indicador de adherencia puede desactivarse cuando el especialista estime que su presentación resulta perjudicial para un paciente determinado.</p>
+<p><strong>RNF-01. Validez metrológica.</strong>
+Opera además como requerimiento ético: la declaración permanente del rango de incertidumbre y la supresión de toda señal de avance o retroceso inferior al cambio mínimo detectable impiden que el sistema comunique progresos o deterioros que la precisión del instrumento no permite sostener.</p>
+</div>
+<p class="volver"><a href="#inicio">Volver al índice de anexos</a></p>
+</section>
+<section class="anexo tarjeta" id="anexo-B" aria-labelledby="titulo-B">
+<header class="anexo-cabecera"><span class="letra" aria-hidden="true">B</span><h1 id="titulo-B">Anexo B. Casos de uso y diagrama</h1></header>
+<p class="fuente">Fuente: repositorio kinestial-docs, <a href="https://github.com/Comprension-del-contexto-social/kinestial-docs/blob/main/casos-de-uso.md">casos-de-uso.md</a> (sin la sección 4, que forma el Anexo H).</p>
+<figure class="diagrama"><a href="img/diagramas/casos-de-uso.svg" target="_blank" rel="noopener" title="Abrir el diagrama en tamaño completo"><img src="img/diagramas/casos-de-uso.svg" alt="Diagrama de casos de uso, con los cuatro actores de la sección 1" width="1127" height="1027" loading="lazy"></a>
+<figcaption>Figura B.1. Diagrama de casos de uso, con los cuatro actores de la sección 1. <a class="ampliar" href="img/diagramas/casos-de-uso.svg" target="_blank" rel="noopener">Abrir en tamaño completo</a></figcaption></figure>
+<h1>Kinestial: Casos de uso y especificación de pantallas</h1>
+<p><strong>Versión 2</strong>, 15 de octubre de 2026
+Alineado con los 11 RF y 8 RNF de <code>requerimientos.md</code> y con las decisiones D1 a D8 de <code>decisiones.md</code>.</p>
+<hr>
+<h2>1. Actores</h2>
+<div class="tabla"><table>
+<thead>
+<tr>
+<th>Actor</th>
+<th>Rol en los casos de uso</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Especialista</strong></td>
+<td>Inscribe pacientes, prepara y ejecuta sesiones, redacta conclusiones. De cualquier disciplina.</td>
+</tr>
+<tr>
+<td><strong>Especialista encargado</strong></td>
+<td>Titular del seguimiento de un paciente, en relación uno a uno. Asigna adyacentes.</td>
+</tr>
+<tr>
+<td><strong>Especialista adyacente</strong></td>
+<td>Accede al seguimiento de los pacientes del encargado y aporta notas desde su especialidad.</td>
+</tr>
+<tr>
+<td><strong>Paciente</strong></td>
+<td>Ejecuta el movimiento y consulta su panel. No administra.</td>
+</tr>
+<tr>
+<td><strong>Sistema</strong></td>
+<td>Captura, calcula, consolida y presenta. No interpreta.</td>
+</tr>
+</tbody></table></div>
+<hr>
+<h2>2. Casos de uso</h2>
+<h3>CU-01. Registrar paciente y habilitar su acceso</h3>
+<p><strong>Actores:</strong> Especialista encargado, Sistema. <strong>Cubre:</strong> RF-01</p>
+<p><strong>Precondición:</strong> el especialista tiene sesión iniciada y vínculo activo con la institución.</p>
+<p><strong>Flujo principal</strong></p>
+<ol>
+<li>El especialista selecciona la creación de un nuevo paciente.</li>
+<li>Ingresa datos de identificación, contexto clínico y articulación en tratamiento.</li>
+<li>El sistema genera un identificador interno y lo asocia a la ficha.</li>
+<li>El especialista registra el consentimiento informado, que incluye el uso de cámara durante las sesiones, con fecha, modalidad y titular.</li>
+<li>El sistema genera una credencial de activación de un solo uso con vigencia de siete días.</li>
+<li>El especialista entrega la credencial al paciente de forma presencial.</li>
+</ol>
+<p><strong>Alternativos</strong></p>
+<ul>
+<li>4.a. Sin consentimiento otorgado → la ficha se crea en ese estado y toda captura queda bloqueada.</li>
+<li>4.b. Consentimiento otorgado por tercero → se registra su identidad y vínculo.</li>
+<li>5.a. La credencial caduca sin usarse → el especialista genera una nueva.</li>
+</ul>
+<p><strong>Postcondición:</strong> existe una ficha con identificador interno; los registros de movimiento se asocian a ese identificador.</p>
+<hr>
+<h3>CU-02. Activar cuenta y acceder a la plataforma</h3>
+<p><strong>Actores:</strong> Paciente, Especialista, Sistema. <strong>Cubre:</strong> RF-01. <strong>Restringe:</strong> RNF-03</p>
+<p><strong>Flujo principal</strong></p>
+<ol>
+<li>El usuario ingresa su RUT y la credencial de activación.</li>
+<li>El sistema valida la credencial y solicita definir una clave propia.</li>
+<li>El usuario la define y confirma.</li>
+<li>El sistema invalida la credencial y habilita la cuenta.</li>
+<li>En accesos posteriores, el usuario ingresa con RUT y clave.</li>
+<li>El sistema resuelve el rol desde la cuenta y presenta la vista correspondiente.</li>
+</ol>
+<p><strong>Alternativos</strong></p>
+<ul>
+<li>2.a. Credencial inválida o caducada → se rechaza el intento; el usuario solicita una nueva.</li>
+<li>5.a. Credenciales incorrectas → mensaje genérico, sin revelar si el identificador existe.</li>
+<li>5.b. Intentos excedidos → cuenta bloqueada; la habilita el especialista.</li>
+<li>6.a. El especialista tiene vínculos con más de una institución → selector de institución <strong>después</strong> de autenticar.</li>
+</ul>
+<p><strong>Postcondición:</strong> el usuario accede solo a lo que su rol habilita.</p>
+<hr>
+<h3>CU-03. Preparar y calibrar la sesión</h3>
+<p><strong>Actores:</strong> Especialista, Sistema. <strong>Cubre:</strong> RF-02. <strong>Restringe:</strong> RNF-05</p>
+<p><strong>Precondición:</strong> paciente con consentimiento registrado; dispositivo de captura y sensor inercial disponibles.</p>
+<p><strong>Flujo principal</strong></p>
+<ol>
+<li>El especialista abre la ficha e inicia una nueva sesión.</li>
+<li>El sistema precarga la configuración de la sesión anterior.</li>
+<li>El especialista confirma o modifica articulación, movimiento, repeticiones y parámetros de captura.</li>
+<li>Define o confirma el rango objetivo que constituye el criterio de alta.</li>
+<li>Vincula el dispositivo de captura: cámara conectada al equipo o teléfono por red local.</li>
+<li>Posiciona el dispositivo, valida el encuadre del segmento corporal y coloca el sensor inercial.</li>
+<li>El sistema calibra ambos instrumentos e informa el resultado.</li>
+<li>El sistema habilita el inicio de la captura.</li>
+</ol>
+<p><strong>Alternativos</strong></p>
+<ul>
+<li>2.a. Sin sesiones previas → configuración sin precargar.</li>
+<li>5.a. El dispositivo no establece conexión → se informa y se indica el procedimiento de vinculación; el inicio sigue deshabilitado.</li>
+<li>7.a. Calibración fallida → se indica la causa probable y se permite reintentar.</li>
+</ul>
+<p><strong>Postcondición:</strong> sesión configurada, dispositivo vinculado y ambos instrumentos calibrados.</p>
+<hr>
+<h3>CU-04. Ejecutar la sesión de medición</h3>
+<p><strong>Actores:</strong> Especialista, Paciente, Sistema. <strong>Cubre:</strong> RF-03, RF-04, RF-05, RF-06. <strong>Restringe:</strong> RNF-01, RNF-02, RNF-03, RNF-04, RNF-07</p>
+<p><strong>Flujo principal</strong></p>
+<ol>
+<li>El especialista inicia la captura.</li>
+<li>El paciente ejecuta el movimiento bajo su guía.</li>
+<li>El sistema captura el ángulo articular por estimación de poses y la velocidad por sensor inercial, sincronizando ambas series.</li>
+<li>El sistema representa el movimiento en dos dimensiones y acompaña todo valor angular de su rango de incertidumbre.</li>
+<li>El sistema identifica y señala los tramos que cumplen la definición de tramo de dificultad.</li>
+<li>El especialista finaliza la captura.</li>
+<li>El sistema calcula las métricas agregadas y almacena la sesión con la serie de puntos, la serie inercial y la reconstrucción geométrica.</li>
+<li>El sistema registra fecha, articulación, movimiento, versión del algoritmo y especialista responsable.</li>
+</ol>
+<p><strong>Alternativos</strong></p>
+<ul>
+<li>3.a. Pérdida de señal de un instrumento → se advierte, se marca el tramo y se permite reanudar.</li>
+<li>3.b. El dispositivo de captura interrumpe la transmisión → se conserva la serie inercial y se reanuda la estimación al restablecerse.</li>
+<li>3.c. Pérdida de conectividad → la captura continúa en local y se sincroniza después.</li>
+<li>6.a. Interrupción anticipada → la sesión se almacena señalada como incompleta.</li>
+</ul>
+<p><strong>Postcondición:</strong> sesión almacenada. No existe registro de video en el sistema.</p>
+<hr>
+<h3>CU-05. Revisar la evolución del paciente</h3>
+<p><strong>Actores:</strong> Especialista, Sistema. <strong>Cubre:</strong> RF-07. <strong>Restringe:</strong> RNF-01, RNF-08</p>
+<p><strong>Precondición:</strong> al menos dos sesiones almacenadas.</p>
+<p><strong>Flujo principal</strong></p>
+<ol>
+<li>El especialista accede a la evolución del paciente.</li>
+<li>El sistema presenta la comparación de métricas del periodo, con su banda de incertidumbre.</li>
+<li>Rotula cada variación según el cambio mínimo detectable, informando &quot;sin cambio detectable&quot; cuando corresponda.</li>
+<li>Contrasta las mediciones contra el rango objetivo.</li>
+<li>Señala estancamientos o retrocesos sostenidos, indicando el umbral configurado que los originó.</li>
+<li>Presenta las notas registradas en el periodo.</li>
+</ol>
+<p><strong>Alternativos</strong></p>
+<ul>
+<li>1.a. Una sola sesión → se presenta esa sesión y se informa que la comparación requiere dos.</li>
+<li>4.a. Rango objetivo alcanzado en dos sesiones consecutivas → el sistema informa el cumplimiento del criterio de alta.</li>
+</ul>
+<hr>
+<h3>CU-06. Registrar y publicar la conclusión clínica</h3>
+<p><strong>Actores:</strong> Especialista, Sistema. <strong>Cubre:</strong> RF-08. <strong>Restringe:</strong> RNF-05, RNF-06</p>
+<p><strong>Flujo principal</strong></p>
+<ol>
+<li>El especialista selecciona el registro de una conclusión desde la evolución.</li>
+<li>El sistema presenta los campos de redacción, <strong>sin contenido previo ni texto sugerido</strong>.</li>
+<li>El especialista redacta en lenguaje dirigido al paciente y las indicaciones para el periodo siguiente.</li>
+<li>Indica si la conclusión es aislada o adherida a la del encargado.</li>
+<li>El sistema previsualiza cómo la verá el paciente, con la evidencia que la acompaña.</li>
+<li>El especialista publica.</li>
+<li>El sistema la registra con autor, especialidad y fecha, y la publica en el panel del paciente.</li>
+</ol>
+<p><strong>Alternativos</strong></p>
+<ul>
+<li>6.a. Guardado como borrador → no aparece en el panel del paciente.</li>
+</ul>
+<hr>
+<h3>CU-07. Consultar el panel del paciente</h3>
+<p><strong>Actores:</strong> Paciente, Sistema. <strong>Cubre:</strong> RF-08, RF-09. <strong>Restringe:</strong> RNF-04, RNF-06</p>
+<p><strong>Flujo principal</strong></p>
+<ol>
+<li>El paciente accede a su panel.</li>
+<li>El sistema presenta primero la conclusión más reciente del encargado, con autor, especialidad y fecha.</li>
+<li>Presenta las conclusiones de los adyacentes del periodo, identificadas por especialidad.</li>
+<li>Presenta la evidencia objetiva que las respalda.</li>
+<li>Presenta el indicador de adherencia del periodo vigente.</li>
+<li>El paciente consulta el historial de conclusiones anteriores.</li>
+</ol>
+<p><strong>Alternativos</strong></p>
+<ul>
+<li>2.a. Sin conclusiones publicadas → se presentan las mediciones y se informa que aún no hay comentarios profesionales.</li>
+<li>5.a. Indicador de adherencia desactivado → el bloque no se presenta.</li>
+</ul>
+<hr>
+<h3>CU-08. Gestionar especialistas adyacentes</h3>
+<p><strong>Actores:</strong> Especialista encargado, Sistema. <strong>Cubre:</strong> RF-10. <strong>Restringe:</strong> RNF-03, RNF-07</p>
+<p><strong>Flujo principal</strong></p>
+<ol>
+<li>El encargado accede a la gestión de su equipo.</li>
+<li>Selecciona un especialista de la institución y lo asigna como adyacente.</li>
+<li>El sistema habilita su acceso al seguimiento de los pacientes del encargado.</li>
+<li>El sistema registra la asignación con autor y fecha.</li>
+</ol>
+<p><strong>Alternativos</strong></p>
+<ul>
+<li>2.a. El especialista no tiene vínculo activo con la institución → la asignación se impide.</li>
+<li>4.a. Revocación → el acceso se retira de inmediato y las conclusiones ya registradas se conservan sin alteración.</li>
+</ul>
+<hr>
+<h3>CU-09. Ajustar la configuración clínica y notificar</h3>
+<p><strong>Actores:</strong> Especialista, Sistema, Especialistas vinculados. <strong>Cubre:</strong> RF-11. <strong>Restringe:</strong> RNF-07, RNF-08</p>
+<p><strong>Flujo principal</strong></p>
+<ol>
+<li>El especialista accede a la configuración clínica del paciente.</li>
+<li>Modifica umbrales de estancamiento o retroceso, objetivo de adherencia o rango objetivo.</li>
+<li>El sistema registra la configuración con autor y fecha.</li>
+<li>El sistema notifica a los demás especialistas vinculados, indicando autor, fecha y parámetro modificado.</li>
+<li>Los notificados pueden solicitar la revisión de la modificación.</li>
+</ol>
+<p><strong>Alternativos</strong></p>
+<ul>
+<li>2.a. Desactivación del indicador de adherencia → deja de presentarse en el panel del paciente y se notifica.</li>
+<li>5.a. Solicitud de revisión → el sistema la registra y la comunica al autor del cambio.</li>
+</ul>
+<hr>
+<h2>3. Inventario de pantallas</h2>
+<div class="tabla"><table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Pantalla</th>
+<th>Rol</th>
+<th>Casos de uso</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>P-01</td>
+<td>Acceso</td>
+<td>Ambos</td>
+<td>CU-02</td>
+</tr>
+<tr>
+<td>P-02</td>
+<td>Activación de cuenta</td>
+<td>Ambos</td>
+<td>CU-02</td>
+</tr>
+<tr>
+<td>P-03</td>
+<td>Listado de pacientes</td>
+<td>Especialista</td>
+<td>entrada general</td>
+</tr>
+<tr>
+<td>P-04</td>
+<td>Registro de paciente y consentimiento</td>
+<td>Especialista</td>
+<td>CU-01</td>
+</tr>
+<tr>
+<td>P-05</td>
+<td>Bloqueo por consentimiento faltante</td>
+<td>Especialista</td>
+<td>CU-01 alt.</td>
+</tr>
+<tr>
+<td>P-06</td>
+<td>Preparación, vinculación y calibración</td>
+<td>Especialista</td>
+<td>CU-03</td>
+</tr>
+<tr>
+<td>P-07</td>
+<td>Sesión en vivo</td>
+<td>Especialista</td>
+<td>CU-04</td>
+</tr>
+<tr>
+<td>P-08</td>
+<td>Resumen de sesión</td>
+<td>Especialista</td>
+<td>CU-04</td>
+</tr>
+<tr>
+<td>P-09</td>
+<td>Evolución del paciente</td>
+<td>Especialista</td>
+<td>CU-05</td>
+</tr>
+<tr>
+<td>P-10</td>
+<td>Registro de conclusión clínica</td>
+<td>Especialista</td>
+<td>CU-06</td>
+</tr>
+<tr>
+<td>P-11</td>
+<td>Panel del paciente: Inicio</td>
+<td>Paciente</td>
+<td>CU-07</td>
+</tr>
+<tr>
+<td>P-12</td>
+<td>Panel del paciente: Mi progreso</td>
+<td>Paciente</td>
+<td>CU-07</td>
+</tr>
+<tr>
+<td>P-13</td>
+<td>Gestión de especialistas adyacentes</td>
+<td>Encargado</td>
+<td>CU-08</td>
+</tr>
+<tr>
+<td>P-14</td>
+<td>Configuración clínica y notificaciones</td>
+<td>Especialista</td>
+<td>CU-09</td>
+</tr>
+</tbody></table></div>
+<p><strong>Flujo principal a conectar en el prototipo:</strong>
+P-01 → P-03 → P-06 → P-07 → P-08 → P-09 → P-10 → P-11
+<strong>Ramas:</strong> P-03 → P-04 → P-05; P-03 → P-13; P-09 → P-14</p>
+<hr>
+<h2>5. Especificación de las pantallas clave</h2>
+<h3>P-06. Preparación, vinculación y calibración</h3>
+<p>Dos pasos en una vista, para sostener el límite de dos minutos.</p>
+<p><strong>Configuración:</strong> articulación, movimiento, repeticiones, parámetros, rango objetivo. Precargada desde la sesión anterior, con distintivo visible.
+<strong>Instrumentos:</strong> vinculación del dispositivo de captura con vista de encuadre, estado del sensor inercial, acción de calibrar y resultado.</p>
+<p><strong>Estados:</strong> dispositivo no vinculado, vinculado sin calibrar, calibrando, calibración válida, calibración fallida con causa.</p>
+<p>El inicio permanece deshabilitado hasta que ambos instrumentos estén calibrados y el encuadre validado.</p>
+<hr>
+<h3>P-07. Sesión en vivo</h3>
+<p>Por D1 <strong>ya no es la pantalla insignia</strong>. Es instrumento de captura y control, de factura sobria.</p>
+<ul>
+<li>Reconstrucción geométrica del movimiento en 2D, sin WebGL.</li>
+<li>Arco recorrido con los tramos de dificultad señalados.</li>
+<li>Medidor angular con su rango de incertidumbre siempre visible.</li>
+<li>Repetición actual sobre el total y tiempo transcurrido.</li>
+<li>Controles grandes: el especialista los opera de pie y a distancia.</li>
+</ul>
+<p><strong>Estados:</strong> lista para iniciar, capturando, señal perdida, sin conectividad, pausada.</p>
+<p><strong>Reglas:</strong> los tramos de dificultad <strong>no se marcan en rojo</strong>: se marcan en azul con etiqueta descriptiva. El valor angular nunca aparece sin su rango.</p>
+<hr>
+<h3>P-09. Evolución del paciente</h3>
+<p>La pantalla de mayor peso tras D1.</p>
+<ul>
+<li>Gráfico de evolución con banda de incertidumbre dibujada.</li>
+<li>Comparación contra la medición basal y contra el rango objetivo.</li>
+<li>Tabla de sesiones; las variaciones bajo el cambio mínimo detectable se rotulan &quot;sin cambio detectable&quot;.</li>
+<li>Alertas de estancamiento o retroceso, con el umbral visible y acceso a ajustarlo.</li>
+<li>Notas del periodo, de todos los especialistas tratantes.</li>
+<li>Acción primaria: registrar conclusión.</li>
+</ul>
+<hr>
+<h3>P-10. Registro de conclusión clínica</h3>
+<p>Panel lateral sobre P-09.</p>
+<ul>
+<li>Dos campos guiados y breves: qué se observó, qué trabajar hasta la próxima sesión.</li>
+<li>Selector: conclusión aislada o adherida a la del encargado.</li>
+<li>Previsualización de lo que verá el paciente.</li>
+<li>Acciones: guardar borrador, publicar.</li>
+</ul>
+<p><strong>Lo que esta pantalla no tiene:</strong> ninguna sugerencia de texto, plantilla automática ni resumen generado. Los campos vacíos son el argumento de RNF-06.</p>
+<hr>
+<h3>P-11. Panel del paciente: Inicio</h3>
+<p>Sin WebGL, tipografía grande, lenguaje llano.</p>
+<div class="tabla"><table>
+<thead>
+<tr>
+<th>Jerarquía</th>
+<th>Contenido</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1</td>
+<td><strong>Conclusión del especialista encargado</strong>: texto grande, con autor, especialidad y fecha</td>
+</tr>
+<tr>
+<td>2</td>
+<td><strong>Notas de los adyacentes</strong> del periodo, asociadas a la anterior, cada una con su especialidad</td>
+</tr>
+<tr>
+<td>3</td>
+<td><strong>Indicaciones hasta la próxima sesión</strong></td>
+</tr>
+<tr>
+<td>4</td>
+<td><strong>Evidencia:</strong> evolución del ángulo con banda de incertidumbre, y última medición con su rango</td>
+</tr>
+<tr>
+<td>5</td>
+<td><strong>Adherencia</strong> del periodo</td>
+</tr>
+</tbody></table></div>
+<p>El orden importa más que el contenido: la conclusión arriba y el gráfico debajo es lo que hace del panel un canal de comunicación clínica y no un tablero de rendimiento.</p>
+<p><strong>Estados:</strong> sin conclusiones, con conclusión del encargado, con notas de varios especialistas, adherencia desactivada.</p>
+<hr>
+<h2>6. Sistema visual</h2>
+<p><strong>Contraste medido sobre blanco.</strong> Los tres colores de marca son para pintar, no para escribir:</p>
+<div class="tabla"><table>
+<thead>
+<tr>
+<th>Color</th>
+<th>Contraste</th>
+<th>Uso</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>#50ECCA</code> menta</td>
+<td>1.48:1</td>
+<td>Relleno y acento. Nunca texto</td>
+</tr>
+<tr>
+<td><code>#50EC7C</code> verde</td>
+<td>1.54:1</td>
+<td>Relleno. Nunca texto</td>
+</tr>
+<tr>
+<td><code>#50C0EC</code> azul</td>
+<td>2.08:1</td>
+<td>Relleno. Nunca texto</td>
+</tr>
+<tr>
+<td><code>#216F5E</code></td>
+<td>6.00:1</td>
+<td>Texto de marca ✓</td>
+</tr>
+<tr>
+<td><code>#134A3E</code></td>
+<td>10.11:1</td>
+<td>Texto destacado ✓</td>
+</tr>
+<tr>
+<td><code>#2C718C</code></td>
+<td>5.46:1</td>
+<td>Texto informativo y series de datos ✓</td>
+</tr>
+<tr>
+<td><code>#616463</code></td>
+<td>5.98:1</td>
+<td>Texto secundario ✓</td>
+</tr>
+<tr>
+<td><code>#222323</code></td>
+<td>15.76:1</td>
+<td>Texto principal ✓</td>
+</tr>
+</tbody></table></div>
+<p>Sobre el fondo <code>#EEF1F0</code> todos bajan cerca de un 12%: <code>#216F5E</code> queda en 5.28 y <code>#2C718C</code> en 4.80, ambos aún sobre el mínimo de 4.5.</p>
+<p><strong>Prohibición semántica.</strong> No usar verde para &quot;mejora&quot; ni rojo para &quot;retroceso&quot; en nada que vea el paciente: esa codificación es interpretación, y la interpretación la hace el especialista (RNF-06).</p>
+<p><strong>Tipografía.</strong> Vista profesional 16 px base. <strong>Vista del paciente 18 px base, 20 px para la conclusión clínica.</strong> Mínimo absoluto 16 px en el panel del paciente (RNF-04).</p>
+<p><strong>Forma.</strong> Radio de tarjeta 16, botón 10, campo 8. Escala de 8 px. Área táctil mínima 44 × 44.</p>
+<p><strong>Componentes críticos:</strong> &quot;Valor con incertidumbre&quot; y &quot;Chip de variación&quot; con su estado <em>sin cambio detectable</em> existen como componentes propios para que ningún número se dibuje suelto. Es RNF-01 garantizado desde el diseño.</p>
+<hr>
+<h2>7. Nota sobre las maquetas renderizadas</h2>
+<p>Las ocho pantallas renderizadas el 1 de octubre sirven como referencia visual de la paleta, la tipografía y la composición. Dos cosas quedaron desactualizadas en ellas: la sesión en vivo aparece como pantalla insignia, lo que D1 revirtió, y el panel del paciente muestra una sola conclusión de una sola persona, sin la estructura multiprofesional de D4.</p>
+
+<p class="volver"><a href="#inicio">Volver al índice de anexos</a></p>
+</section>
+<section class="anexo tarjeta" id="anexo-C" aria-labelledby="titulo-C">
+<header class="anexo-cabecera"><span class="letra" aria-hidden="true">C</span><h1 id="titulo-C">Anexo C. Arquitectura, protocolo del sensor y decisiones técnicas</h1></header>
+<p class="fuente">Fuente: repositorio kinestial-docs, <a href="https://github.com/Comprension-del-contexto-social/kinestial-docs/blob/main/arquitectura.md">arquitectura.md</a>, <a href="https://github.com/Comprension-del-contexto-social/kinestial-docs/blob/main/protocolo-sensor.md">protocolo-sensor.md</a>, <a href="https://github.com/Comprension-del-contexto-social/kinestial-docs/blob/main/adr/0001-cierre-diseno-tecnico.md">adr/0001-cierre-diseno-tecnico.md</a>.</p>
+<div class="doc"><h1>Kinestial: Arquitectura técnica</h1>
+<p><strong>Versión:</strong> 1, 7 de diciembre de 2026
+<strong>Estado:</strong> vigente para el prototipo del Avance 3. Los cambios se registran como ADR en <code>adr/</code>.</p>
+<p>Este documento, junto con <code>modelo-datos.md</code>, <code>contrato-api.md</code> y <code>protocolo-sensor.md</code>, describe cómo se construye el prototipo. Lo que el sistema debe hacer está en <code>requerimientos.md</code>, que manda en caso de diferencia. Las decisiones que cerraron este diseño, con las alternativas descartadas, están en <code>adr/0001-cierre-diseno-tecnico.md</code>.</p>
+<h2>1. Alcance del prototipo</h2>
+<p>El prototipo se construye en la Fase 3, entre el 21 de diciembre y el 8 de enero: tres semanas con dos feriados y una evaluación del curso. Por eso el trabajo se ordena en dos prioridades, y la segunda se aborda solo cuando la primera está terminada.</p>
+<p><strong>Prioridad 1, el flujo principal (P-01 a P-12).</strong> Acceso y activación de cuenta, listado y registro de pacientes con consentimiento, preparación y calibración, captura, resumen de la sesión, evolución, conclusión clínica y panel del paciente con su historial. Cubre de RF-01 a RF-09. La configuración clínica parte con los valores iniciales de la sección 4.7, y el rango objetivo se define en P-06.</p>
+<p><strong>Prioridad 2.</strong> Especialistas adyacentes (P-13, RF-10), edición de la configuración clínica con notificaciones (P-14, RF-11), consulta del registro de accesos, operaciones sobre los datos personales (exportar, corregir, revocar el consentimiento y suprimir), bloqueo por intentos fallidos y selector de institución.</p>
+<p><strong>Fuera del prototipo:</strong></p>
+<ul>
+<li>Teléfono por red local y cámara de profundidad como dispositivo de captura. Se usa una cámara web conectada al equipo del especialista, integrada o USB, idealmente sobre un trípode.</li>
+<li>Sesiones domiciliarias: la adherencia cuenta solo las sesiones hechas en consulta.</li>
+<li>Varios movimientos por paciente: cada ficha sigue un movimiento, por ejemplo la flexión de la rodilla derecha.</li>
+<li>Una persona que es especialista y paciente a la vez, y un paciente atendido en dos instituciones.</li>
+<li>Alta de instituciones y especialistas desde la interfaz: se cargan como datos de ejemplo.</li>
+<li>Notificaciones por correo y despliegue en un servidor: el prototipo corre en un solo equipo.</li>
+</ul>
+<h2>2. Componentes</h2>
+<figure class="diagrama"><a href="img/diagramas/componentes.svg" target="_blank" rel="noopener" title="Abrir el diagrama en tamaño completo"><img src="img/diagramas/componentes.svg" alt="Componentes del prototipo y flujo de datos (sección 2)" width="440" height="860" loading="lazy"></a>
+<figcaption>Figura C.1. Componentes del prototipo y flujo de datos (sección 2). <a class="ampliar" href="img/diagramas/componentes.svg" target="_blank" rel="noopener">Abrir en tamaño completo</a></figcaption></figure>
+<div class="tabla"><table>
+<thead>
+<tr>
+<th>Componente</th>
+<th>Qué hace</th>
+<th>Dónde vive</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Isla de captura</td>
+<td>Corre MediaPipe sobre la imagen de la cámara, calcula el ángulo, dibuja la reconstrucción 2D, cuenta repeticiones, detecta tramos de dificultad y calcula las métricas con el algoritmo de la sección 4. Guarda la sesión en IndexedDB hasta que el backend la recibe. La imagen solo existe en la memoria del navegador mientras se procesa</td>
+<td><code>kinestial-frontend</code></td>
+</tr>
+<tr>
+<td>Resto de la web</td>
+<td>Vistas del especialista y del paciente, sin WebGL. La reconstrucción de P-08 y P-12 usa el mismo código de dibujo que la captura, y los gráficos usan Chart.js, que dibuja en Canvas 2D</td>
+<td><code>kinestial-frontend</code></td>
+</tr>
+<tr>
+<td>Middleware local</td>
+<td>Lee el sensor por USB y reenvía sus muestras al navegador por un WebSocket que solo acepta conexiones del propio equipo</td>
+<td><code>kinestial-backend</code>, carpeta <code>sensor/middleware</code></td>
+</tr>
+<tr>
+<td>Firmware</td>
+<td>Muestrea el sensor a 50 Hz, resta el sesgo del giroscopio y marca si hay movimiento</td>
+<td><code>kinestial-backend</code>, carpeta <code>sensor/firmware</code></td>
+</tr>
+<tr>
+<td>Backend</td>
+<td>Cuentas, pacientes, consentimiento, configuración clínica, almacenamiento de sesiones, comparación entre sesiones, conclusiones, panel del paciente y registro de accesos</td>
+<td><code>kinestial-backend</code></td>
+</tr>
+<tr>
+<td>Base de datos</td>
+<td>PostgreSQL con dos esquemas separados (<code>modelo-datos.md</code>)</td>
+<td>Migraciones en <code>kinestial-backend</code></td>
+</tr>
+</tbody></table></div>
+<h2>3. Flujo de una sesión</h2>
+<figure class="diagrama"><a href="img/diagramas/secuencia-sesion.svg" target="_blank" rel="noopener" title="Abrir el diagrama en tamaño completo"><img src="img/diagramas/secuencia-sesion.svg" alt="Flujo de una sesión de medición (sección 3)" width="907" height="940" loading="lazy"></a>
+<figcaption>Figura C.2. Flujo de una sesión de medición (sección 3). <a class="ampliar" href="img/diagramas/secuencia-sesion.svg" target="_blank" rel="noopener">Abrir en tamaño completo</a></figcaption></figure>
+<p>Si se corta la conexión durante la captura, la medición sigue: el navegador no necesita al backend para medir. Si el envío final falla, la sesión queda en IndexedDB como &quot;pendiente de envío&quot; y se reenvía sola al volver la conexión, o con el botón Reintentar. Como el identificador lo genera el navegador, un reenvío no duplica la sesión. IndexedDB conserva la sesión aunque se cierre el navegador; la página, en cambio, necesita conexión para volver a cargarse. Para preparar una sesión también se necesita conexión, porque el backend verifica el consentimiento.</p>
+<h2>4. Algoritmo de medición, versión 1</h2>
+<h3>4.1 Movimientos del prototipo</h3>
+<div class="tabla"><table>
+<thead>
+<tr>
+<th>Movimiento</th>
+<th>Puntos de MediaPipe (izquierdo / derecho)</th>
+<th>Ángulo que se informa</th>
+<th>Vista de la cámara</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Flexión de rodilla</td>
+<td>Cadera, rodilla y tobillo (23, 25, 27 / 24, 26, 28)</td>
+<td>180° menos el ángulo interno en la rodilla</td>
+<td>Lateral</td>
+</tr>
+<tr>
+<td>Flexión de codo</td>
+<td>Hombro, codo y muñeca (11, 13, 15 / 12, 14, 16)</td>
+<td>180° menos el ángulo interno en el codo</td>
+<td>Lateral</td>
+</tr>
+<tr>
+<td>Flexión de hombro</td>
+<td>Cadera, hombro y codo (23, 11, 13 / 24, 12, 14)</td>
+<td>Ángulo en el hombro entre el tronco y el brazo</td>
+<td>Lateral</td>
+</tr>
+<tr>
+<td>Abducción de hombro</td>
+<td>Cadera, hombro y codo (23, 11, 13 / 24, 12, 14)</td>
+<td>Ángulo en el hombro entre el tronco y el brazo</td>
+<td>Frontal</td>
+</tr>
+</tbody></table></div>
+<p>En los cuatro, un ángulo mayor significa más recorrido y la posición de partida queda cerca de 0°.</p>
+<h3>4.2 Calibración</h3>
+<p>Con el paciente en la posición de partida, la calibración dura 2 s. La cámara queda calibrada si los tres puntos del movimiento son visibles en todos los fotogramas (encuadre válido) y el ángulo varía menos de 10°; el promedio de esos 2 s es el ángulo de reposo. El sensor queda calibrado si permanece quieto en ese lapso (<code>protocolo-sensor.md</code>). Si algo falla, P-06 muestra la causa, por ejemplo &quot;El sensor se movió durante la calibración&quot; o &quot;La cadera no es visible&quot;.</p>
+<h3>4.3 Cálculo</h3>
+<ol>
+<li><strong>Puntos corporales.</strong> MediaPipe Pose Landmarker, modelo <em>lite</em>, en el navegador y en CPU (el modo GPU de MediaPipe usa WebGL), sobre una imagen de 640 × 480 a 15 fotogramas por segundo. Son valores por defecto: el especialista puede subirlos en P-06 si el equipo lo permite. Se conservan los puntos 11 a 32, de los hombros a los pies, en 2D y con su visibilidad. Los de la cara (0 a 10) no se usan y se descartan en el navegador.</li>
+<li><strong>Ángulo.</strong> Se calcula con los tres puntos de la tabla 4.1, después de pasar las coordenadas normalizadas a píxeles (x por el ancho, y por el alto). Un fotograma es válido si los tres puntos tienen visibilidad de al menos 0,5.</li>
+<li><strong>Suavizado.</strong> Promedio de los últimos 3 ángulos válidos. Como solo usa fotogramas pasados, da el mismo resultado en vivo y en la revisión (RF-04).</li>
+<li><strong>Velocidad angular.</strong> Diferencia entre dos ángulos suavizados consecutivos dividida por el tiempo entre ellos, en grados por segundo.</li>
+<li><strong>Repeticiones.</strong> Una repetición empieza cuando el ángulo supera en 15° al de reposo y termina cuando baja de 10° sobre el reposo; la diferencia entre ambos umbrales evita contar dos veces una oscilación cerca del límite. Su fase de ida va desde el último fotograma, antes de que empiece la repetición, en que el ángulo estaba a menos de 5° del reposo, hasta el ángulo máximo de la repetición. Si desde la repetición anterior no hubo ningún fotograma así, la fase parte en el ángulo más bajo de ese intervalo.</li>
+<li><strong>Tramos de dificultad.</strong> La definición operacional se aplica al arco de cada repetición, que es su fase de ida, dividido en segmentos de 10° (de 0° a 10°, de 10° a 20°, etc.). Un segmento es tramo de dificultad si el ángulo permanece en él más tiempo que el factor de permanencia (2) multiplicado por la mediana de los tiempos de los demás segmentos de ese arco, o si, dentro de él, la velocidad angular se mantiene bajo el factor de velocidad (0,40) multiplicado por la velocidad media del arco durante al menos 300 ms seguidos. Los tres valores vienen de la configuración clínica del paciente. En los resúmenes, cada segmento marcado aparece con el número de repeticiones en que se detectó, por ejemplo &quot;40° a 50°, en 4 de 10 repeticiones&quot;.</li>
+<li><strong>Métricas de la sesión.</strong> Ángulo máximo (el mayor de todas las repeticiones), ángulo mínimo (el menor al inicio de las fases de ida), velocidad angular media de las fases de ida, repeticiones detectadas, porcentaje de señal perdida y duración. Con sensor se agregan la velocidad media del sensor (módulo del giroscopio mientras marca movimiento) y el tiempo en movimiento.</li>
+<li><strong>Señal perdida.</strong> Suma de los intervalos de más de 200 ms entre dos fotogramas válidos consecutivos, como porcentaje de la duración de la captura. Se mide en la cámara porque las comparaciones entre sesiones usan el ángulo; los cortes del sensor se informan aparte.</li>
+<li><strong>Sesión completa.</strong> Repeticiones detectadas iguales o mayores a las indicadas, y señal perdida de 10 % o menos. Si no se cumple, la sesión se guarda como incompleta. Lo calcula el backend al recibir la sesión.</li>
+<li><strong>Incertidumbre.</strong> ±5° fija en esta versión (RNF-01). Todo ángulo se guarda y se muestra con ella.</li>
+</ol>
+<h3>4.4 Referencia de pose objetivo (RF-05)</h3>
+<p>RF-05 pide contrastar el movimiento con una referencia de pose objetivo. En el prototipo esa referencia es el rango objetivo del paciente: la reconstrucción 2D dibuja en trazo claro el segmento móvil en el ángulo del límite superior del rango, y el arco muestra el rango completo. Así se ve la distancia entre la posición alcanzada y la posición objetivo, sin guardar un esqueleto de referencia por paciente. Los tramos de dificultad siguen la definición operacional (sección 4.3, paso 6).</p>
+<h3>4.5 Comparación entre sesiones</h3>
+<p>La calcula el backend cada vez que se pide la evolución, sobre las sesiones del movimiento que sigue la ficha.</p>
+<ul>
+<li>Solo las sesiones completas entran en las variaciones, los avisos y el rango objetivo, porque una sesión incompleta puede no registrar el ángulo máximo real. Las incompletas aparecen marcadas en la tabla de P-09 y cuentan para la adherencia.</li>
+<li><strong>Variación.</strong> Diferencia del ángulo máximo con la sesión completa anterior. Es cambio detectable si su valor absoluto es de 5° o más; si no, se informa &quot;Sin cambio detectable&quot;. La primera sesión completa es la basal y se dibuja como referencia en el gráfico.</li>
+<li><strong>Estancamiento.</strong> Se toma como referencia la sesión completa anterior a las últimas N (N = 3 por defecto). Hay estancamiento si el ángulo máximo de cada una de esas N sesiones queda a menos de 5° del de la referencia. Hacen falta N + 1 sesiones completas.</li>
+<li><strong>Retroceso sostenido.</strong> Con la misma referencia, aplicada a las últimas K sesiones (K = 2 por defecto), hay retroceso sostenido si el ángulo máximo de cada una de ellas queda al menos 5° por debajo del de la referencia.</li>
+<li><strong>Rango objetivo alcanzado.</strong> En las dos últimas sesiones completas, el arco medido cubre el rango objetivo salvo diferencias menores que la incertidumbre: el ángulo máximo es mayor o igual al límite superior menos 5°, y el mínimo es menor o igual al límite inferior más 5°.</li>
+<li><strong>Adherencia.</strong> Sesiones realizadas, completas e incompletas, en los últimos 30 días, sobre las sesiones indicadas para ese periodo. Se muestra como &quot;6 de 8 sesiones&quot;.</li>
+</ul>
+<p>La web muestra estos avisos con redacción descriptiva, sin las palabras &quot;estancamiento&quot; ni &quot;retroceso&quot; (P-09).</p>
+<h3>4.6 Base temporal y sensor</h3>
+<p>Las dos series usan el reloj del navegador del especialista, en milisegundos desde el inicio de la captura. Cada fotograma toma la hora en que se entrega a MediaPipe, y cada muestra del sensor, la hora en que llega desde el middleware. Como cámara y sensor están conectados al mismo equipo, no hace falta sincronizar relojes. La prueba de concepto mide el retraso entre ambos caminos (RF-03 exige que no supere 100 ms; el procedimiento está en <code>protocolo-sensor.md</code>). Si la cámara llega con un retraso estable, se corrige restando ese valor a sus marcas de tiempo.</p>
+<p>Sin sensor conectado, P-06 mantiene deshabilitado el inicio (RF-02). Para desarrollo, y para una demostración en que el sensor falle, existe la variable <code>PUBLIC_SENSOR_OBLIGATORIO=false</code> del frontend, que permite iniciar solo con la cámara. La sesión queda marcada como sin sensor y sus métricas del sensor quedan vacías. No es el comportamiento normal del sistema.</p>
+<h3>4.7 Parámetros</h3>
+<div class="tabla"><table>
+<thead>
+<tr>
+<th>Parámetro</th>
+<th>Valor</th>
+<th>Se ajusta</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Rango objetivo</td>
+<td>Lo define el especialista</td>
+<td>Por paciente (P-06 y P-14)</td>
+</tr>
+<tr>
+<td>Sesiones sin cambio para avisar (N)</td>
+<td>3</td>
+<td>Por paciente (P-14)</td>
+</tr>
+<tr>
+<td>Sesiones con disminución para avisar (K)</td>
+<td>2</td>
+<td>Por paciente (P-14)</td>
+</tr>
+<tr>
+<td>Factor de permanencia del tramo</td>
+<td>2</td>
+<td>Por paciente, sin pantalla en el prototipo</td>
+</tr>
+<tr>
+<td>Factor de velocidad del tramo</td>
+<td>0,40</td>
+<td>Por paciente, sin pantalla en el prototipo</td>
+</tr>
+<tr>
+<td>Duración mínima del tramo</td>
+<td>300 ms</td>
+<td>Por paciente, sin pantalla en el prototipo</td>
+</tr>
+<tr>
+<td>Sesiones indicadas por periodo</td>
+<td>8</td>
+<td>Por paciente (P-14)</td>
+</tr>
+<tr>
+<td>Largo del periodo de adherencia</td>
+<td>30 días</td>
+<td>Por paciente, sin pantalla en el prototipo</td>
+</tr>
+<tr>
+<td>Adherencia visible para el paciente</td>
+<td>Sí</td>
+<td>Por paciente (P-14)</td>
+</tr>
+<tr>
+<td>Resolución y frecuencia de la cámara</td>
+<td>640 × 480, 15 Hz</td>
+<td>Por sesión (P-06)</td>
+</tr>
+<tr>
+<td>Frecuencia del sensor</td>
+<td>50 Hz</td>
+<td>Fija</td>
+</tr>
+<tr>
+<td>Visibilidad mínima de un punto</td>
+<td>0,5</td>
+<td>Fija en la versión 1</td>
+</tr>
+<tr>
+<td>Ventana de suavizado</td>
+<td>3 fotogramas</td>
+<td>Fija en la versión 1</td>
+</tr>
+<tr>
+<td>Umbrales de repetición</td>
+<td>15° para empezar y 10° para terminar, sobre el reposo</td>
+<td>Fijos en la versión 1</td>
+</tr>
+<tr>
+<td>Corte de señal</td>
+<td>Más de 200 ms sin fotograma válido</td>
+<td>Fijo en la versión 1</td>
+</tr>
+<tr>
+<td>Calibración</td>
+<td>2 s, con variación del ángulo menor a 10°</td>
+<td>Fija en la versión 1</td>
+</tr>
+<tr>
+<td>Corrección del retraso de la cámara</td>
+<td>0 ms</td>
+<td>Fija; se ajusta tras la prueba de concepto</td>
+</tr>
+<tr>
+<td>Ancho del segmento de tramo</td>
+<td>10°</td>
+<td>Fijo (definición operacional)</td>
+</tr>
+<tr>
+<td>Incertidumbre</td>
+<td>±5°</td>
+<td>Fija (RNF-01)</td>
+</tr>
+</tbody></table></div>
+<p>Cambiar un valor fijo o una fórmula obliga a subir la versión del algoritmo, que se guarda en cada sesión (RNF-07).</p>
+<h2>5. Seguridad y privacidad</h2>
+<ul>
+<li><strong>Sin video (RNF-03, D8).</strong> La imagen de la cámara solo existe en la memoria del navegador mientras MediaPipe la procesa. Ningún componente guarda ni envía fotogramas. La API no tiene campos para imágenes, y el backend rechaza los campos desconocidos (<code>contrato-api.md</code>, sección 1).</li>
+<li><strong>Identidad separada del movimiento (RNF-03).</strong> Hay dos esquemas: <code>movimiento</code> no tiene nombres, RUT ni texto libre, y el paciente aparece solo como un código interno aleatorio (<code>modelo-datos.md</code>). Tampoco se guardan los puntos de la cara (sección 4.3).</li>
+<li><strong>Aislamiento entre instituciones (RNF-03).</strong> Cada consulta se filtra por la institución activa de la sesión. Un recurso de otra institución responde igual que uno inexistente (404), para no revelar que existe.</li>
+<li><strong>Acceso.</strong> Sesión de servidor con Spring Security: cookie <code>HttpOnly</code> con <code>SameSite=Lax</code> (y <code>Secure</code> al desplegar con HTTPS) y token CSRF en las peticiones que modifican datos. Las contraseñas se guardan con BCrypt. La credencial de activación es un valor aleatorio de 32 bytes, guardado como hash, de un solo uso y con vigencia de 7 días; nunca se deriva del RUT. Los errores de acceso usan un mensaje genérico.</li>
+<li><strong>Middleware.</strong> Escucha solo en <code>127.0.0.1</code>, así que no acepta conexiones desde otros equipos. Por él solo pasan los números del sensor.</li>
+<li><strong>TLS.</strong> En el prototipo todo corre en un equipo y el tráfico no sale de él. RNF-03 exige TLS para todo el tráfico: un despliegue en red pondría la web y el backend detrás de un proxy con HTTPS, por ejemplo Caddy. El prototipo no lo incluye.</li>
+<li><strong>Registro de accesos (RNF-07).</strong> Cada vez que un especialista abre una ficha, la evolución, una sesión o una exportación, el backend guarda quién, qué paciente, qué acción y cuándo.</li>
+</ul>
+<h2>6. Entorno del prototipo</h2>
+<ul>
+<li>PostgreSQL en Docker, levantado con <code>docker compose</code> desde <code>kinestial-backend</code>.</li>
+<li>Backend Spring Boot con Java 21. Migraciones con Flyway: una crea los esquemas y otra carga datos de ejemplo con nombres ficticios, los mismos del Figma.</li>
+<li>Frontend Astro en modo estático: las páginas se generan al compilar y cada isla pide sus datos a la API desde el navegador. Como Astro no genera una página por paciente, el identificador va como parámetro de consulta (<code>/paciente?id=...</code>).</li>
+<li>En desarrollo y en la demostración, el servidor de Astro reenvía <code>/api</code> al backend (proxy de Vite). La web y la API comparten origen, y la cookie de sesión funciona sin configurar CORS.</li>
+<li>El modelo de MediaPipe y sus archivos WASM se sirven desde el propio frontend, para que la captura no dependa de internet.</li>
+<li>Middleware en Python 3, con las bibliotecas <code>pyserial</code> y <code>websockets</code>.</li>
+</ul>
+<h2>7. Validación con la prueba de concepto</h2>
+<p>La prueba de concepto, al inicio de la Fase 3, mide:</p>
+<ul>
+<li>El error del ángulo contra el goniómetro en los cuatro movimientos. RNF-01 exige que el 95 % de las diferencias quede dentro de ±5°.</li>
+<li>La frecuencia que sostiene MediaPipe en CPU en los computadores del equipo (RF-03).</li>
+<li>El retraso entre cámara y sensor, con la prueba de <code>protocolo-sensor.md</code> (RF-03).</li>
+<li>Los tramos de dificultad, con series sintéticas en las pruebas del módulo de medición y con capturas reales: una serie uniforme no marca ninguno y una con una pausa marca el segmento de la pausa (RF-05). Se revisan en especial el inicio y el final del arco, donde el movimiento acelera y frena. Si quedan marcados en casi todas las repeticiones, se informa a la contraparte, porque la definición operacional no distingue esos casos.</li>
+</ul>
+<p>Si un resultado no cumple, se informa en el Avance 3 y el parámetro se ajusta con una versión nueva del algoritmo.</p>
+<h2>8. Trazabilidad</h2>
+<div class="tabla"><table>
+<thead>
+<tr>
+<th>Requerimiento</th>
+<th>Dónde se cumple</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>RF-01</td>
+<td>Backend: ficha con código interno, consentimiento y credencial de un solo uso; sin consentimiento no se guardan sesiones. Web: P-02, P-04 y P-05</td>
+</tr>
+<tr>
+<td>RF-02</td>
+<td>Isla de captura: precarga, encuadre y calibración de ambos instrumentos, con el inicio bloqueado hasta completarlas (P-06, sección 4.2)</td>
+</tr>
+<tr>
+<td>RF-03</td>
+<td>Isla de captura y middleware: ambas series con el reloj del navegador (sección 4.6)</td>
+</tr>
+<tr>
+<td>RF-04</td>
+<td>El mismo código de dibujo en vivo y en revisión, sobre Canvas 2D, con un suavizado que solo usa fotogramas pasados (sección 4.3, paso 3)</td>
+</tr>
+<tr>
+<td>RF-05</td>
+<td>Tramos de dificultad (sección 4.3, paso 6) y referencia de pose objetivo (sección 4.4)</td>
+</tr>
+<tr>
+<td>RF-06</td>
+<td>Backend: guarda las series, la reconstrucción, las métricas y los tramos, con los parámetros usados. El módulo de medición los regenera desde la captura (<code>modelo-datos.md</code>, sección 4)</td>
+</tr>
+<tr>
+<td>RF-07</td>
+<td>Backend: variaciones y avisos (sección 4.5). Web: P-09</td>
+</tr>
+<tr>
+<td>RF-08</td>
+<td>Backend: conclusiones con autor, especialidad y fecha; los borradores no llegan al panel. Web: P-10, P-11 y P-12</td>
+</tr>
+<tr>
+<td>RF-09</td>
+<td>Backend: adherencia (sección 4.5), que se omite si está oculta. Web: P-11</td>
+</tr>
+<tr>
+<td>RF-10</td>
+<td>Backend: adyacentes asociados al encargado. Web: P-13 (prioridad 2)</td>
+</tr>
+<tr>
+<td>RF-11</td>
+<td>Backend: configuración versionada y notificaciones. Web: P-14 (prioridad 2)</td>
+</tr>
+<tr>
+<td>RNF-01</td>
+<td>±5° en todo ángulo y &quot;Sin cambio detectable&quot; bajo ese umbral; validación en la prueba de concepto (sección 7)</td>
+</tr>
+<tr>
+<td>RNF-02</td>
+<td>Medición y dibujo en el mismo navegador, sin ida y vuelta al servidor</td>
+</tr>
+<tr>
+<td>RNF-03</td>
+<td>Sección 5. Las operaciones sobre datos personales son de prioridad 2, y TLS queda para un despliegue en red</td>
+</tr>
+<tr>
+<td>RNF-04</td>
+<td>Sin WebGL (Canvas 2D, Chart.js y MediaPipe en CPU); captura sin conexión con reenvío (sección 3); tamaños y contrastes del sistema de diseño</td>
+</tr>
+<tr>
+<td>RNF-05</td>
+<td>P-06 precargada en una sola vista; P-10 como panel lateral</td>
+</tr>
+<tr>
+<td>RNF-06</td>
+<td>Campos de conclusión vacíos, avisos descriptivos y sin verde ni rojo</td>
+</tr>
+<tr>
+<td>RNF-07</td>
+<td>Cada sesión guarda fecha, articulación, movimiento, versión del algoritmo y especialista; registro de accesos</td>
+</tr>
+<tr>
+<td>RNF-08</td>
+<td>Configuración clínica por paciente, versionada con autor y fecha</td>
+</tr>
+</tbody></table></div>
+</div>
+<div class="doc"><h1>Kinestial: Protocolo del sensor inercial</h1>
+<p><strong>Versión:</strong> 1, 7 de diciembre de 2026
+<strong>Estado:</strong> vigente para el prototipo del Avance 3. Los cambios se registran como ADR en <code>adr/</code>.</p>
+<p>Describe cómo se comunican el sensor, el middleware y el navegador (<code>arquitectura.md</code>, sección 2). El firmware y el middleware viven en <code>kinestial-backend</code>, carpeta <code>sensor</code>.</p>
+<h2>1. Hardware</h2>
+<ul>
+<li>Una placa con USB y una unidad inercial de 6 ejes (acelerómetro y giroscopio). Sirve, por ejemplo, un ESP32 o un Arduino con un módulo MPU-6050. La placa concreta la elige el responsable de hardware: basta con que cumpla este protocolo.</li>
+<li>Conexión por cable USB al equipo del especialista, que también la alimenta. Un cable de 2 m o más permite que el paciente se mueva. La conexión inalámbrica queda fuera del prototipo.</li>
+<li>El sensor se fija con una banda elástica al segmento que se mueve: la pierna, bajo la rodilla, para la flexión de rodilla; el antebrazo para la flexión de codo; el brazo para los movimientos de hombro.</li>
+<li>Rangos sugeridos: ±4 g para el acelerómetro y ±500 °/s para el giroscopio.</li>
+</ul>
+<h2>2. Firmware y middleware (USB)</h2>
+<p>Puerto serie a 115200 baudios. Texto, un mensaje por línea, con los campos separados por comas.</p>
+<div class="tabla"><table>
+<thead>
+<tr>
+<th>Mensaje del firmware</th>
+<th>Formato</th>
+<th>Cuándo</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Muestra</td>
+<td><code>M,&lt;ms&gt;,&lt;ax&gt;,&lt;ay&gt;,&lt;az&gt;,&lt;gx&gt;,&lt;gy&gt;,&lt;gz&gt;,&lt;mov&gt;</code></td>
+<td>50 veces por segundo</td>
+</tr>
+<tr>
+<td>Listo</td>
+<td><code>E,LISTO</code></td>
+<td>Al encender</td>
+</tr>
+<tr>
+<td>Calibración</td>
+<td><code>C,VALIDA</code> o <code>C,FALLIDA,MOVIMIENTO</code></td>
+<td>Al terminar una calibración</td>
+</tr>
+</tbody></table></div>
+<ul>
+<li><code>ms</code>: milisegundos desde que se encendió la placa (<code>millis()</code>).</li>
+<li><code>ax</code>, <code>ay</code>, <code>az</code>: aceleración en m/s², con dos decimales.</li>
+<li><code>gx</code>, <code>gy</code>, <code>gz</code>: velocidad angular en °/s, con dos decimales y el sesgo ya restado.</li>
+<li><code>mov</code>: <code>1</code> si el módulo de la velocidad angular supera 10 °/s, y <code>0</code> si no.</li>
+</ul>
+<p>El middleware envía <code>CAL</code> para iniciar una calibración. El firmware lee el giroscopio durante 2 s. Si en algún eje la diferencia entre la lectura mayor y la menor supera 5 °/s, el sensor se movió: responde <code>C,FALLIDA,MOVIMIENTO</code> y conserva el sesgo anterior. Si no, guarda el promedio de cada eje como sesgo y responde <code>C,VALIDA</code>.</p>
+<h2>3. Middleware y navegador (WebSocket)</h2>
+<p>El middleware escucha en <code>ws://127.0.0.1:8765</code> y atiende a un navegador a la vez. Los mensajes van en JSON.</p>
+<div class="tabla"><table>
+<thead>
+<tr>
+<th>Mensaje</th>
+<th>Sentido</th>
+<th>Ejemplo</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Estado</td>
+<td>Middleware a navegador</td>
+<td><code>{ &quot;tipo&quot;: &quot;estado&quot;, &quot;sensor&quot;: &quot;conectado&quot; }</code></td>
+</tr>
+<tr>
+<td>Muestra</td>
+<td>Middleware a navegador</td>
+<td><code>{ &quot;tipo&quot;: &quot;muestra&quot;, &quot;ms&quot;: 183245, &quot;acel&quot;: [0.12, 9.71, 0.2], &quot;giro&quot;: [0.4, -12.3, 0.1], &quot;mov&quot;: false }</code></td>
+</tr>
+<tr>
+<td>Resultado de la calibración</td>
+<td>Middleware a navegador</td>
+<td><code>{ &quot;tipo&quot;: &quot;calibracion&quot;, &quot;resultado&quot;: &quot;fallida&quot;, &quot;causa&quot;: &quot;MOVIMIENTO&quot; }</code></td>
+</tr>
+<tr>
+<td>Pedido de calibración</td>
+<td>Navegador a middleware</td>
+<td><code>{ &quot;tipo&quot;: &quot;calibrar&quot; }</code></td>
+</tr>
+</tbody></table></div>
+<ul>
+<li>El estado (<code>conectado</code> o <code>desconectado</code>) se envía cuando se conecta el navegador y cada vez que cambia. Si el sensor se desconecta, el middleware intenta abrir el puerto de nuevo cada 2 s.</li>
+<li>El navegador marca cada muestra con su propio reloj al recibirla (<code>arquitectura.md</code>, sección 4.6). El campo <code>ms</code> sirve para detectar muestras perdidas: entre dos muestras seguidas debería haber unos 20 ms.</li>
+<li>Si pasan más de 500 ms sin muestras durante la captura, P-07 muestra &quot;Se perdió la señal del sensor&quot; y la cámara sigue midiendo.</li>
+<li>La causa <code>MOVIMIENTO</code> se muestra en P-06 como &quot;El sensor se movió durante la calibración&quot;.</li>
+</ul>
+<h2>4. Puesta en marcha</h2>
+<pre><code class="language-bash">cd kinestial-backend/sensor/middleware
+pip install pyserial websockets
+python middleware.py                          # usa la placa si hay una sola conectada
+python middleware.py --puerto /dev/ttyUSB0    # en Windows, por ejemplo COM3
+</code></pre>
+<h2>5. Prueba de sincronía (RF-03)</h2>
+<p>RF-03 exige que las dos series compartan una base temporal con una desviación máxima de 100 ms. Como el navegador marca ambas con su reloj, queda por medir cuánto tarda cada camino en llegar a él.</p>
+<ol>
+<li>Fijar el sensor en el antebrazo y ubicar la cámara de lado, como para la flexión de codo.</li>
+<li>Hacer 10 flexiones rápidas, con una detención marcada al final de cada una.</li>
+<li>En cada flexión, comparar el instante de mayor velocidad angular según la cámara, calculada sin suavizar, con el de mayor velocidad del giroscopio. La diferencia es el retraso de la cámara respecto del sensor.</li>
+<li>Informar el promedio y el máximo de las 10 diferencias. Con 15 fotogramas y 50 muestras por segundo, cada diferencia puede errar en unos 40 ms; por eso se promedian.</li>
+<li>Si el retraso supera 100 ms pero es estable, se registra como corrección del retraso de la cámara (<code>arquitectura.md</code>, sección 4.7), con una versión nueva del algoritmo, y se repite la prueba.</li>
+</ol>
+</div>
+<div class="doc"><h1>ADR 0001: Cierre del diseño técnico del prototipo</h1>
+<p><strong>Fecha:</strong> 7 de diciembre de 2026
+<strong>Estado:</strong> aceptada</p>
+<h2>Contexto</h2>
+<p>La primera versión de la arquitectura, del modelo de datos y del contrato de API dejó puntos sin resolver: cómo se usa la referencia de pose objetivo, de dónde sale la velocidad de los tramos de dificultad, contra qué sesión se mide un retroceso, cómo llegaría la imagen de un teléfono, cómo se sincronizan cámara y sensor, cómo se ejercen los derechos sobre los datos personales y dónde vive el texto libre, entre otros. Tampoco existía un protocolo para el sensor. El paro del 19 de octubre al 2 de diciembre dejó poco tiempo para resolverlos en conjunto, y la Fase 3, en que se construye el prototipo, dura tres semanas.</p>
+<h2>Decisión</h2>
+<p>Se adopta la versión 1 de <code>arquitectura.md</code>, <code>modelo-datos.md</code>, <code>contrato-api.md</code> y <code>protocolo-sensor.md</code>. Cuando la especificación admitía más de una lectura, se eligió la más simple que cumple los criterios de verificación de <code>requerimientos.md</code>. Las decisiones concretas son estas:</p>
+<h3>Alcance</h3>
+<div class="tabla"><table>
+<thead>
+<tr>
+<th>N.º</th>
+<th>Decisión</th>
+<th>Alternativa descartada y motivo</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>T1</td>
+<td>El prototipo se construye en dos prioridades: primero el flujo principal, P-01 a P-12 (<code>arquitectura.md</code>, sección 1)</td>
+<td>Construir todo lo especificado: no cabe en tres semanas</td>
+</tr>
+</tbody></table></div>
+<h3>Captura</h3>
+<div class="tabla"><table>
+<thead>
+<tr>
+<th>N.º</th>
+<th>Decisión</th>
+<th>Alternativa descartada y motivo</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>T2</td>
+<td>Cámara web conectada al equipo del especialista</td>
+<td>Teléfono por red local: exige un canal propio, WebRTC o WebSocket con TLS dentro de la red de la clínica. Tampoco sirve una aplicación que convierta el teléfono en cámara web, porque el video viajaría por la red y la estimación no correría en el dispositivo que capta la imagen</td>
+</tr>
+<tr>
+<td>T3</td>
+<td>MediaPipe Pose Landmarker, modelo <em>lite</em>, en CPU</td>
+<td>YOLO-Pose: necesita un motor de inferencia aparte en el navegador y tiene menos ejemplos para web. El modo GPU de MediaPipe usa WebGL (RNF-04)</td>
+</tr>
+<tr>
+<td>T4</td>
+<td>Canvas 2D para la reconstrucción y Chart.js para los gráficos</td>
+<td>SVG dibujado a mano: más trabajo para animar 15 fotogramas por segundo</td>
+</tr>
+<tr>
+<td>T5</td>
+<td>El módulo de medición corre en el navegador y sus métricas son las oficiales; el backend guarda y compara</td>
+<td>Recalcular en el backend: obligaría a mantener la misma fórmula en JavaScript, para la vista en vivo, y en Java, con resultados idénticos</td>
+</tr>
+<tr>
+<td>T6</td>
+<td>La sesión se envía completa al finalizar, con un identificador generado por el navegador y una copia en IndexedDB hasta que el backend la recibe</td>
+<td>Envío continuo por WebSocket, con cola sin conexión y claves de idempotencia: más piezas para el mismo resultado, y nadie revisa los datos durante la sesión (D1)</td>
+</tr>
+<tr>
+<td>T7</td>
+<td>Un solo reloj, el del navegador, para cámara y sensor</td>
+<td>Sincronizar relojes con mensajes de ida y vuelta: innecesario si ambas series llegan al mismo equipo</td>
+</tr>
+<tr>
+<td>T8</td>
+<td>La velocidad de los tramos de dificultad sale de la serie de la cámara</td>
+<td>Giroscopio: mide el giro del segmento y no el de la articulación, y dejaría los tramos dependiendo del sensor</td>
+</tr>
+<tr>
+<td>T9</td>
+<td>La referencia de pose objetivo es el rango objetivo, dibujado sobre la reconstrucción (<code>arquitectura.md</code>, sección 4.4)</td>
+<td>Guardar un esqueleto de referencia por paciente: la definición de tramo de dificultad no lo usa, y registrarlo agrega un paso a la consulta</td>
+</tr>
+<tr>
+<td>T10</td>
+<td>Los puntos de la cara se descartan en el navegador</td>
+<td>Guardar los 33 puntos: los de la cara no se usan, y su geometría podría ayudar a identificar a la persona</td>
+</tr>
+<tr>
+<td>T11</td>
+<td>Middleware en Python que reenvía el sensor por un WebSocket local</td>
+<td>Leer el puerto USB desde el navegador (Web Serial): solo funciona en navegadores basados en Chromium</td>
+</tr>
+<tr>
+<td>T12</td>
+<td>Sin sensor no se puede iniciar, salvo con un modo para desarrollo y demostraciones (<code>arquitectura.md</code>, sección 4.6)</td>
+<td>Exigir siempre el sensor: una falla del hardware dejaría sin demostración todo el flujo</td>
+</tr>
+</tbody></table></div>
+<h3>Comparación entre sesiones</h3>
+<div class="tabla"><table>
+<thead>
+<tr>
+<th>N.º</th>
+<th>Decisión</th>
+<th>Alternativa descartada y motivo</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>T13</td>
+<td>Estancamiento y retroceso sostenido se miden contra la sesión anterior al grupo evaluado; la basal es solo una referencia en el gráfico</td>
+<td>Comparar cada sesión con la inmediatamente anterior: una mejora lenta, de 4° por sesión, se marcaría como estancamiento. Comparar con la basal: no detecta una disminución que llega después de una mejora</td>
+</tr>
+<tr>
+<td>T14</td>
+<td>Solo las sesiones completas entran en variaciones, avisos y rango objetivo; todas cuentan para la adherencia</td>
+<td>Usar todas: una sesión incompleta puede no registrar el ángulo máximo real</td>
+</tr>
+<tr>
+<td>T15</td>
+<td>La señal perdida, para decidir si una sesión es completa, se mide en la cámara</td>
+<td>Sumar también los cortes del sensor: las comparaciones usan el ángulo, y los cortes del sensor se informan aparte</td>
+</tr>
+<tr>
+<td>T16</td>
+<td>El rango objetivo se da por alcanzado con una tolerancia de 5° en cada límite</td>
+<td>Exigir el valor exacto: en extensión completa la medición nunca baja de 0°, y una diferencia menor que la incertidumbre no es detectable (RNF-01)</td>
+</tr>
+<tr>
+<td>T17</td>
+<td>Cada ficha sigue un movimiento</td>
+<td>Varios movimientos por paciente, con rangos objetivo propios: complica la configuración y la evolución</td>
+</tr>
+</tbody></table></div>
+<h3>Datos</h3>
+<div class="tabla"><table>
+<thead>
+<tr>
+<th>N.º</th>
+<th>Decisión</th>
+<th>Alternativa descartada y motivo</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>T18</td>
+<td><code>movimiento</code> guarda solo las sesiones; conclusiones, configuración y notificaciones van en <code>identidad</code></td>
+<td>Conclusiones en <code>movimiento</code>: su texto libre puede nombrar al paciente. La configuración y las notificaciones se consultan junto con la ficha</td>
+</tr>
+<tr>
+<td>T19</td>
+<td>Series en columnas <code>jsonb</code></td>
+<td>Archivos binarios comprimidos: más trabajo para uno o dos MB por sesión, que PostgreSQL ya comprime</td>
+</tr>
+<tr>
+<td>T20</td>
+<td>Un solo usuario de base de datos para ambos esquemas</td>
+<td>Un usuario por esquema: protege más, pero complica la evolución y el panel, que cruzan ambos esquemas. Queda para un despliegue real</td>
+</tr>
+<tr>
+<td>T21</td>
+<td>El rol sale de los datos de la cuenta: con vínculo activo es especialista y con ficha es paciente</td>
+<td>Un campo de rol fijo: podría contradecir a los vínculos</td>
+</tr>
+<tr>
+<td>T22</td>
+<td>Los adyacentes se asocian al encargado (RF-10, CU-08)</td>
+<td>Asignarlos por paciente, como en la versión anterior del Figma</td>
+</tr>
+<tr>
+<td>T23</td>
+<td>Cualquier especialista del paciente puede cambiar su configuración clínica, y los demás reciben la notificación</td>
+<td>Solo el encargado: CU-09 no limita quién la cambia, y RF-11 existe para que los demás revisen el cambio</td>
+</tr>
+</tbody></table></div>
+<h3>Seguridad y datos personales</h3>
+<div class="tabla"><table>
+<thead>
+<tr>
+<th>N.º</th>
+<th>Decisión</th>
+<th>Alternativa descartada y motivo</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>T24</td>
+<td>Sesión de servidor con cookie y token CSRF</td>
+<td>JWT: más piezas, y un token no se puede anular antes de que venza sin agregar otro mecanismo</td>
+</tr>
+<tr>
+<td>T25</td>
+<td>La cuenta bloqueada recibe el mismo 401 que una contraseña incorrecta</td>
+<td>Código 423: revela que el RUT existe</td>
+</tr>
+<tr>
+<td>T26</td>
+<td>Los derechos de la Ley 21.719 son operaciones del encargado sobre la ficha, y la supresión borra todos los datos del paciente</td>
+<td>Un flujo de solicitudes con estados y plazos: más trabajo sin ganancia para el prototipo. Anonimizar en vez de borrar: conservar esos datos solo serviría para un uso secundario, que D2 dejó fuera</td>
+</tr>
+<tr>
+<td>T27</td>
+<td>Exportación en JSON, con una vista imprimible en la web</td>
+<td>PDF generado en el servidor: una biblioteca más para algo que el navegador ya imprime</td>
+</tr>
+<tr>
+<td>T28</td>
+<td>El registro de accesos lo consulta solo el encargado</td>
+<td>Un rol administrativo: el prototipo no lo tiene</td>
+</tr>
+</tbody></table></div>
+<h3>Organización del código</h3>
+<div class="tabla"><table>
+<thead>
+<tr>
+<th>N.º</th>
+<th>Decisión</th>
+<th>Alternativa descartada y motivo</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>T29</td>
+<td>Firmware y middleware en <code>kinestial-backend</code>, carpeta <code>sensor</code></td>
+<td>Un cuarto repositorio: es poco código y tiene el mismo responsable que el backend</td>
+</tr>
+<tr>
+<td>T30</td>
+<td>Astro en modo estático; cada isla pide sus datos a la API</td>
+<td>Astro con servidor (SSR): agrega un servidor Node entre la web y el backend</td>
+</tr>
+</tbody></table></div>
+<h2>Consecuencias</h2>
+<ul>
+<li>Los cuatro documentos dejan de ser borradores, y el prototipo se construye sobre ellos.</li>
+<li>Lo que la prueba de concepto puede cambiar: el margen de ±5°, la frecuencia de la cámara, la corrección del retraso entre cámara y sensor, la ventana de suavizado y el comportamiento de los tramos de dificultad al inicio y al final del arco. Cada ajuste sube la versión del algoritmo.</li>
+<li>Lo que el prototipo no resuelve y habría que revisar antes de usarlo con pacientes reales: TLS y despliegue en red, un usuario de base de datos por esquema, los plazos de conservación de datos clínicos frente a la supresión, el teléfono como dispositivo de captura, y las personas con más de un rol o atendidas en más de una institución.</li>
+<li>Un cambio a cualquiera de estas decisiones se registra en un ADR nuevo, que indica qué decisión reemplaza.</li>
+</ul>
+</div>
+<p class="volver"><a href="#inicio">Volver al índice de anexos</a></p>
+</section>
+<section class="anexo tarjeta" id="anexo-D" aria-labelledby="titulo-D">
+<header class="anexo-cabecera"><span class="letra" aria-hidden="true">D</span><h1 id="titulo-D">Anexo D. Modelo de datos</h1></header>
+<p class="fuente">Fuente: repositorio kinestial-docs, <a href="https://github.com/Comprension-del-contexto-social/kinestial-docs/blob/main/modelo-datos.md">modelo-datos.md</a>.</p>
+<div class="doc"><h1>Kinestial: Modelo de datos</h1>
+<p><strong>Versión:</strong> 1, 7 de diciembre de 2026
+<strong>Estado:</strong> vigente para el prototipo del Avance 3. Los cambios se registran como ADR en <code>adr/</code>.</p>
+<p>Los nombres siguen la convención del código (camelCase, en español). En la base de datos van en snake_case, y Spring Boot hace la conversión.</p>
+<h2>1. Dos esquemas</h2>
+<p>PostgreSQL, con dos esquemas en la misma base:</p>
+<div class="tabla"><table>
+<thead>
+<tr>
+<th>Esquema</th>
+<th>Qué guarda</th>
+<th>¿Identifica a la persona?</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>identidad</code></td>
+<td>Instituciones, cuentas, vínculos, fichas, consentimiento, credenciales, configuración clínica, notificaciones, conclusiones y registro de accesos</td>
+<td>Sí</td>
+</tr>
+<tr>
+<td><code>movimiento</code></td>
+<td>Sesiones de medición: series, reconstrucción, métricas y tramos de dificultad</td>
+<td>No</td>
+</tr>
+</tbody></table></div>
+<ul>
+<li><code>movimiento</code> no tiene nombres, RUT, contacto ni texto libre. Cada sesión se asocia al paciente por <code>pacienteCodigo</code>, un UUID aleatorio que solo aparece en <code>identidad.paciente.codigo_interno</code>. No hay clave foránea entre los esquemas, así que con acceso solo a <code>movimiento</code> no se puede saber de quién es una sesión (RF-01, RNF-03).</li>
+<li>Todo texto libre escrito por personas (conclusiones y motivos de una solicitud de revisión) queda en <code>identidad</code>, porque puede nombrar al paciente.</li>
+<li>En el prototipo, el backend usa un solo usuario de base de datos para ambos esquemas.</li>
+</ul>
+<h2>2. Esquema <code>identidad</code></h2>
+<div class="tabla"><table>
+<thead>
+<tr>
+<th>Entidad</th>
+<th>Atributos</th>
+<th>Reglas</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>Institucion</code></td>
+<td><code>id</code> (uuid), <code>nombre</code></td>
+<td>Frontera de aislamiento: toda consulta se filtra por la institución activa de la sesión (RNF-03). Se carga como dato de ejemplo</td>
+</tr>
+<tr>
+<td><code>Cuenta</code></td>
+<td><code>id</code> (uuid), <code>rut</code> (único), <code>nombre</code>, <code>hashContrasena</code> (vacío hasta activar), <code>estado</code> (<code>PENDIENTE</code>, <code>ACTIVA</code> o <code>BLOQUEADA</code>), <code>intentosFallidos</code>, <code>creadaEn</code></td>
+<td>Pertenece a la persona. El rol no se guarda: la cuenta es de especialista si tiene un vínculo activo y de paciente si tiene ficha; en el prototipo, una de las dos cosas. Cinco intentos fallidos seguidos la bloquean (prioridad 2)</td>
+</tr>
+<tr>
+<td><code>VinculoProfesional</code></td>
+<td><code>id</code> (uuid), <code>cuentaId</code>, <code>institucionId</code>, <code>especialidad</code>, <code>activo</code>, <code>creadoEn</code>, <code>revocadoEn</code></td>
+<td>Revocarlo lo desactiva sin borrar la cuenta ni alterar la autoría de sus conclusiones. Nunca se borra. En el prototipo, cada especialista tiene un vínculo</td>
+</tr>
+<tr>
+<td><code>EspecialistaAdyacente</code></td>
+<td><code>id</code> (uuid), <code>encargadoVinculoId</code>, <code>adyacenteVinculoId</code>, <code>asignadoEn</code>, <code>revocadoEn</code></td>
+<td>Ambos vínculos activos y de la misma institución. Mientras no se revoque, el adyacente accede a todos los pacientes del encargado (RF-10)</td>
+</tr>
+<tr>
+<td><code>Paciente</code></td>
+<td><code>id</code> (uuid), <code>institucionId</code>, <code>cuentaId</code>, <code>codigoInterno</code> (uuid, único), <code>encargadoVinculoId</code>, <code>contextoClinico</code>, <code>creadoEn</code></td>
+<td>Es la ficha. Quien la crea queda como encargado. <code>codigoInterno</code> se genera al azar, nunca a partir del RUT, y es el único dato que comparte con <code>movimiento</code> (RF-01). El nombre y el RUT están en la cuenta</td>
+</tr>
+<tr>
+<td><code>Consentimiento</code></td>
+<td><code>id</code> (uuid), <code>pacienteId</code>, <code>fecha</code>, <code>modalidad</code> (<code>ESCRITO</code> o <code>DIGITAL</code>), <code>titular</code> (<code>PACIENTE</code> o <code>TERCERO</code>), <code>terceroNombre</code>, <code>terceroRut</code>, <code>terceroRelacion</code>, <code>registradoPorVinculoId</code>, <code>registradoEn</code>, <code>revocadoEn</code></td>
+<td>Cubre el uso de la cámara en las sesiones. Hay consentimiento vigente si existe un registro sin <code>revocadoEn</code>. Sin él, el backend rechaza toda sesión (RF-01). Revocarlo es la operación de oposición (prioridad 2)</td>
+</tr>
+<tr>
+<td><code>CredencialActivacion</code></td>
+<td><code>id</code> (uuid), <code>cuentaId</code>, <code>hashCredencial</code>, <code>emitidaPorVinculoId</code>, <code>creadaEn</code>, <code>expiraEn</code>, <code>usadaEn</code></td>
+<td>32 bytes aleatorios que se muestran una sola vez; se guarda su hash SHA-256. Vence a los 7 días. Al emitir una nueva se borran las anteriores sin usar (RF-01)</td>
+</tr>
+<tr>
+<td><code>ConfiguracionClinica</code></td>
+<td><code>id</code> (uuid), <code>pacienteId</code>, <code>version</code>, <code>articulacion</code>, <code>movimiento</code>, <code>lado</code>, <code>rangoObjetivoMinimo</code>, <code>rangoObjetivoMaximo</code>, <code>sesionesSinCambio</code>, <code>sesionesConDisminucion</code>, <code>sesionesIndicadas</code>, <code>periodoAdherenciaDias</code>, <code>adherenciaVisible</code>, <code>factorPermanencia</code>, <code>factorVelocidad</code>, <code>duracionMinimaTramoMs</code>, <code>autorVinculoId</code>, <code>creadaEn</code></td>
+<td>Cada cambio crea una versión nueva con autor y fecha, y las anteriores no se modifican (RNF-08). La vigente es la de mayor versión. La primera se crea junto con la ficha, con los valores iniciales de <code>arquitectura.md</code> (sección 4.7) y el rango objetivo vacío hasta P-06</td>
+</tr>
+<tr>
+<td><code>Notificacion</code></td>
+<td><code>id</code> (uuid), <code>destinatarioVinculoId</code>, <code>emisorVinculoId</code>, <code>pacienteId</code>, <code>tipo</code> (<code>CAMBIO_CONFIGURACION</code> o <code>SOLICITUD_REVISION</code>), <code>configuracionId</code>, <code>cambios</code> (jsonb: parámetro, valor anterior y valor nuevo), <code>motivo</code>, <code>creadaEn</code>, <code>leidaEn</code>, <code>revisionSolicitadaEn</code></td>
+<td>Un cambio de configuración genera una notificación para cada uno de los demás especialistas del paciente. Solicitar la revisión genera otra, de tipo <code>SOLICITUD_REVISION</code>, para el autor del cambio, con un motivo opcional (RF-11, prioridad 2)</td>
+</tr>
+<tr>
+<td><code>ConclusionClinica</code></td>
+<td><code>id</code> (uuid), <code>pacienteId</code>, <code>autorVinculoId</code>, <code>adheridaAId</code>, <code>observacion</code>, <code>indicaciones</code>, <code>estado</code> (<code>BORRADOR</code> o <code>PUBLICADA</code>), <code>creadaEn</code>, <code>publicadaEn</code></td>
+<td>Solo texto escrito por el especialista: el sistema no genera ni sugiere contenido (RNF-06). Un borrador lo ve solo su autor, y una conclusión publicada no se modifica (RF-08). <code>adheridaAId</code> apunta a una conclusión publicada del encargado y queda vacía si la conclusión es aislada o del propio encargado. El nombre y la especialidad del autor se leen de su vínculo, que nunca se borra</td>
+</tr>
+<tr>
+<td><code>RegistroAcceso</code></td>
+<td><code>id</code> (uuid), <code>institucionId</code>, <code>vinculoId</code>, <code>pacienteId</code>, <code>accion</code>, <code>fechaHora</code></td>
+<td>Solo se agregan filas (RNF-07). Acciones: <code>VER_FICHA</code>, <code>VER_EVOLUCION</code>, <code>VER_SESION</code>, <code>EXPORTAR</code>, <code>RECTIFICAR</code>, <code>REVOCAR_CONSENTIMIENTO</code> y <code>SUPRIMIR</code>. <code>pacienteId</code> no tiene clave foránea, para que el registro sobreviva a la supresión de la ficha. Lo consulta el encargado (prioridad 2)</td>
+</tr>
+</tbody></table></div>
+<h2>3. Esquema <code>movimiento</code></h2>
+<div class="tabla"><table>
+<thead>
+<tr>
+<th>Entidad</th>
+<th>Atributos</th>
+<th>Reglas</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>Sesion</code></td>
+<td><code>id</code> (uuid, generado por el navegador), <code>institucionId</code>, <code>pacienteCodigo</code>, <code>especialistaVinculoId</code>, <code>articulacion</code>, <code>movimiento</code>, <code>lado</code>, <code>inicio</code>, <code>fin</code>, <code>repeticionesIndicadas</code>, <code>conSensor</code>, <code>completa</code>, <code>versionAlgoritmo</code>, <code>incertidumbreGrados</code>, <code>parametros</code> (jsonb), <code>recibidaEn</code></td>
+<td>Guarda los cinco campos de RNF-07: fecha (<code>inicio</code>), articulación, movimiento, versión del algoritmo y especialista responsable. <code>completa</code> la calcula el backend al recibir la sesión (<code>arquitectura.md</code>, sección 4.3, paso 9). <code>parametros</code> guarda todos los valores con que se midió, incluidos la cámara, el rango objetivo y el ángulo de reposo</td>
+</tr>
+<tr>
+<td><code>SeriePuntosCorporales</code></td>
+<td><code>sesionId</code>, <code>puntos</code> (jsonb)</td>
+<td>Por cada fotograma, su marca de tiempo y los puntos 11 a 32 en coordenadas normalizadas 2D, con su visibilidad. Nunca imagen (D8)</td>
+</tr>
+<tr>
+<td><code>SerieInercial</code></td>
+<td><code>sesionId</code>, <code>muestras</code> (jsonb)</td>
+<td>Existe solo si la sesión tuvo sensor. Por cada muestra, la marca del navegador, la del microcontrolador, la aceleración, la velocidad angular y la marca de movimiento (<code>protocolo-sensor.md</code>)</td>
+</tr>
+<tr>
+<td><code>ReconstruccionGeometrica</code></td>
+<td><code>sesionId</code>, <code>fotogramas</code> (jsonb)</td>
+<td>Por cada fotograma, los tres vértices de la articulación en píxeles, el ángulo suavizado y si el fotograma es válido. Es lo que se dibuja en P-07, P-08 y P-12 (RF-04)</td>
+</tr>
+<tr>
+<td><code>MetricaSesion</code></td>
+<td><code>sesionId</code>, <code>anguloMaximo</code>, <code>anguloMinimo</code>, <code>velocidadMedia</code>, <code>repeticionesDetectadas</code>, <code>senalPerdida</code>, <code>duracionMs</code>, <code>velocidadMediaSensor</code>, <code>tiempoEnMovimientoMs</code></td>
+<td>Ángulos en grados, que se muestran siempre con <code>incertidumbreGrados</code> de la sesión (RNF-01). Las dos últimas columnas quedan vacías si no hubo sensor</td>
+</tr>
+<tr>
+<td><code>TramoDificultad</code></td>
+<td><code>id</code> (uuid), <code>sesionId</code>, <code>repeticion</code>, <code>desdeGrados</code>, <code>hastaGrados</code>, <code>criterio</code> (<code>PERMANENCIA</code>, <code>VELOCIDAD</code> o <code>AMBOS</code>), <code>tiempoMs</code></td>
+<td>Una fila por segmento marcado en cada repetición (<code>arquitectura.md</code>, sección 4.3, paso 6). Se muestra con su rango y el número de repeticiones, sin lenguaje diagnóstico (RNF-06)</td>
+</tr>
+</tbody></table></div>
+<p>Las columnas <code>jsonb</code> se mapean en el backend con <code>@JdbcTypeCode(SqlTypes.JSON)</code> de Hibernate. Una sesión de dos minutos ocupa entre 1 y 2 MB de JSON (22 puntos a 15 fotogramas por segundo y 50 muestras por segundo del sensor), y PostgreSQL comprime estos valores al guardarlos.</p>
+<h2>4. Operaciones que el modelo debe permitir</h2>
+<ul>
+<li><strong>Regenerar una sesión (RF-06).</strong> Con <code>SeriePuntosCorporales</code>, <code>SerieInercial</code> y <code>Sesion.parametros</code>, el módulo de medición del frontend vuelve a producir la reconstrucción, las métricas y los tramos. Una prueba automática del frontend lo comprueba con una sesión guardada: el resultado debe coincidir con lo almacenado.</li>
+<li><strong>Comparar sesiones (RF-07).</strong> La evolución lee las sesiones completas del paciente desde <code>movimiento</code>, por <code>pacienteCodigo</code> y en orden de <code>inicio</code>, y los umbrales desde la configuración vigente en <code>identidad</code>.</li>
+<li><strong>Revocar un adyacente (RF-10).</strong> Se completa <code>revocadoEn</code>. Los permisos se consultan en cada petición, así que el acceso se pierde de inmediato; sus conclusiones quedan intactas.</li>
+<li><strong>Suprimir una ficha (Ley 21.719, prioridad 2).</strong> En una transacción se borran la cuenta, la ficha, el consentimiento, las credenciales, la configuración, las notificaciones y las conclusiones del paciente y, en <code>movimiento</code>, todas las sesiones con su código interno. Queda solo la entrada <code>SUPRIMIR</code> del registro de accesos. Si la normativa sanitaria obliga a conservar estos datos por un plazo, esta operación debe revisarse antes de usar el sistema con pacientes reales.</li>
+</ul>
+<h2>5. Diagrama</h2>
+<p>Las líneas punteadas son relaciones sin clave foránea.</p>
+<figure class="diagrama"><a href="img/diagramas/datos-identidad.svg" target="_blank" rel="noopener" title="Abrir el diagrama en tamaño completo"><img src="img/diagramas/datos-identidad.svg" alt="Modelo de datos, esquema identidad (sección 5)" width="1098" height="1121" loading="lazy"></a>
+<figcaption>Figura D.1. Modelo de datos, esquema identidad (sección 5). <a class="ampliar" href="img/diagramas/datos-identidad.svg" target="_blank" rel="noopener">Abrir en tamaño completo</a></figcaption></figure>
+<figure class="diagrama"><a href="img/diagramas/datos-movimiento.svg" target="_blank" rel="noopener" title="Abrir el diagrama en tamaño completo"><img src="img/diagramas/datos-movimiento.svg" alt="Modelo de datos, esquema movimiento (sección 5). Paciente aparece como referencia: la sesión se asocia por código interno, sin clave foránea entre esquemas" width="1125" height="615" loading="lazy"></a>
+<figcaption>Figura D.2. Modelo de datos, esquema movimiento (sección 5). Paciente aparece como referencia: la sesión se asocia por código interno, sin clave foránea entre esquemas. <a class="ampliar" href="img/diagramas/datos-movimiento.svg" target="_blank" rel="noopener">Abrir en tamaño completo</a></figcaption></figure>
+</div>
+<p class="volver"><a href="#inicio">Volver al índice de anexos</a></p>
+</section>
+<section class="anexo tarjeta" id="anexo-E" aria-labelledby="titulo-E">
+<header class="anexo-cabecera"><span class="letra" aria-hidden="true">E</span><h1 id="titulo-E">Anexo E. Contrato de API</h1></header>
+<p class="fuente">Fuente: repositorio kinestial-docs, <a href="https://github.com/Comprension-del-contexto-social/kinestial-docs/blob/main/contrato-api.md">contrato-api.md</a>.</p>
+<div class="doc"><h1>Kinestial: Contrato de API</h1>
+<p><strong>Versión:</strong> 1, 7 de diciembre de 2026
+<strong>Estado:</strong> vigente para el prototipo del Avance 3. Los cambios se registran como ADR en <code>adr/</code>.</p>
+<p>API REST del backend (<code>kinestial-backend</code>), usada por la web (<code>kinestial-frontend</code>). El canal entre el sensor, el middleware y el navegador está en <code>protocolo-sensor.md</code>. La columna &quot;Prioridad&quot; remite al alcance de <code>arquitectura.md</code>, sección 1.</p>
+<h2>1. Convenciones</h2>
+<ul>
+<li>JSON en UTF-8, bajo el prefijo <code>/api</code>. Rutas y campos en español; los campos, en camelCase.</li>
+<li>La web y la API comparten origen (<code>arquitectura.md</code>, sección 6), así que no hace falta CORS.</li>
+<li><strong>Sesión.</strong> Al ingresar, Spring Security crea una sesión de servidor y el navegador recibe su cookie (<code>HttpOnly</code>, <code>SameSite=Lax</code>). Las peticiones que modifican datos (POST, PUT, PATCH y DELETE) llevan la cabecera <code>X-XSRF-TOKEN</code> con el valor de la cookie <code>XSRF-TOKEN</code>.</li>
+<li>El cliente nunca envía su rol ni su institución: el backend los toma de la sesión. Los permisos se revisan en cada petición.</li>
+<li>Fechas en ISO 8601 con zona horaria. Ángulos en grados. Los tiempos de las series, en milisegundos desde el inicio de la captura.</li>
+<li>El backend rechaza los campos desconocidos (<code>spring.jackson.deserialization.fail-on-unknown-properties=true</code>), y las series se reciben como estructuras con tipos definidos, no como JSON libre. Ningún cuerpo puede transportar una imagen (RNF-03, D8).</li>
+</ul>
+<h2>2. Tipos comunes</h2>
+<p><strong><code>MedicionAngular</code>.</strong> Todo ángulo que la API entrega para mostrar va en este formato, y la web lo dibuja con el componente &quot;Valor con incertidumbre&quot; (RNF-01).</p>
+<pre><code class="language-json">{ &quot;valor&quot;: 95.2, &quot;incertidumbre&quot;: 5.0 }
+</code></pre>
+<p><strong><code>VariacionAngular</code>.</strong> Diferencia del ángulo máximo entre dos sesiones. <code>detectable</code> es verdadero si el valor absoluto de la diferencia es igual o mayor que la incertidumbre. Si es falso, el campo <code>diferencia</code> no se envía y la web muestra &quot;Sin cambio detectable&quot;.</p>
+<pre><code class="language-json">{ &quot;diferencia&quot;: 6.1, &quot;incertidumbre&quot;: 5.0, &quot;detectable&quot;: true }
+{ &quot;incertidumbre&quot;: 5.0, &quot;detectable&quot;: false }
+</code></pre>
+<p><strong>Errores.</strong> Código HTTP y un cuerpo con un código estable y un mensaje neutro (RNF-06):</p>
+<pre><code class="language-json">{ &quot;codigo&quot;: &quot;CONSENTIMIENTO_REQUERIDO&quot;, &quot;mensaje&quot;: &quot;La ficha no tiene un consentimiento vigente.&quot; }
+</code></pre>
+<div class="tabla"><table>
+<thead>
+<tr>
+<th>HTTP</th>
+<th>Cuándo</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>400</td>
+<td>Datos inválidos (<code>DATOS_INVALIDOS</code>)</td>
+</tr>
+<tr>
+<td>401</td>
+<td>Sin sesión, o credenciales incorrectas</td>
+</tr>
+<tr>
+<td>403</td>
+<td>Sin permiso para la acción, o sin consentimiento vigente</td>
+</tr>
+<tr>
+<td>404</td>
+<td>No existe, o pertenece a otra institución: la respuesta es la misma para no revelar que existe</td>
+</tr>
+<tr>
+<td>409</td>
+<td>Conflicto con el estado actual, por ejemplo publicar una conclusión ya publicada</td>
+</tr>
+</tbody></table></div>
+<h2>3. Permisos</h2>
+<p>&quot;Encargado&quot; es el encargado del paciente, y &quot;adyacente&quot;, un adyacente de ese encargado. Para cualquier otro especialista, el paciente no existe (404).</p>
+<div class="tabla"><table>
+<thead>
+<tr>
+<th>Acción</th>
+<th>Encargado</th>
+<th>Adyacente</th>
+<th>Paciente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Registrar un paciente (quien lo registra queda como encargado)</td>
+<td>Sí</td>
+<td>Sí</td>
+<td>No</td>
+</tr>
+<tr>
+<td>Ver ficha, evolución y sesiones</td>
+<td>Sí</td>
+<td>Sí</td>
+<td>Solo las propias, por <code>/api/mi-panel</code></td>
+</tr>
+<tr>
+<td>Capturar sesiones</td>
+<td>Sí</td>
+<td>Sí</td>
+<td>No</td>
+</tr>
+<tr>
+<td>Escribir conclusiones</td>
+<td>Sí</td>
+<td>Sí</td>
+<td>No</td>
+</tr>
+<tr>
+<td>Cambiar la configuración clínica</td>
+<td>Sí</td>
+<td>Sí</td>
+<td>No</td>
+</tr>
+<tr>
+<td>Asignar y revocar adyacentes</td>
+<td>Sí</td>
+<td>No</td>
+<td>No</td>
+</tr>
+<tr>
+<td>Exportar, corregir, revocar el consentimiento y suprimir</td>
+<td>Sí</td>
+<td>No</td>
+<td>No</td>
+</tr>
+<tr>
+<td>Consultar el registro de accesos y desbloquear la cuenta del paciente</td>
+<td>Sí</td>
+<td>No</td>
+<td>No</td>
+</tr>
+</tbody></table></div>
+<h2>4. Autenticación (<code>/api/autenticacion</code>)</h2>
+<div class="tabla"><table>
+<thead>
+<tr>
+<th>Ruta</th>
+<th>Prioridad</th>
+<th>Qué hace</th>
+<th>Respuestas</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>POST /ingresar</code></td>
+<td>1</td>
+<td><code>{ rut, contrasena }</code>. Crea la sesión</td>
+<td>200 <code>{ nombre, rol, especialidad, institucion }</code> (<code>especialidad</code> e <code>institucion</code> solo para especialistas). 401 con &quot;RUT o contraseña incorrectos.&quot;, también si la cuenta está pendiente o bloqueada</td>
+</tr>
+<tr>
+<td><code>POST /activar</code></td>
+<td>1</td>
+<td><code>{ rut, credencial, contrasena }</code>. Define la contraseña (8 caracteres o más) y anula la credencial</td>
+<td>204. 400 con &quot;No fue posible activar la cuenta.&quot;, sin decir si falló el RUT, la credencial o el plazo</td>
+</tr>
+<tr>
+<td><code>POST /salir</code></td>
+<td>1</td>
+<td>Cierra la sesión</td>
+<td>204</td>
+</tr>
+<tr>
+<td><code>GET /yo</code></td>
+<td>1</td>
+<td>Datos de la sesión actual, para que la web elija la vista</td>
+<td>200 como <code>/ingresar</code>. 401</td>
+</tr>
+</tbody></table></div>
+<p>Cinco intentos fallidos seguidos bloquean la cuenta (prioridad 2); el encargado la desbloquea (sección 10).</p>
+<h2>5. Pacientes y consentimiento (<code>/api/pacientes</code>)</h2>
+<div class="tabla"><table>
+<thead>
+<tr>
+<th>Ruta</th>
+<th>Prioridad</th>
+<th>Qué hace</th>
+<th>Respuestas</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>GET /</code></td>
+<td>1</td>
+<td>Pacientes del especialista en su institución: los propios y los de los encargados con que es adyacente</td>
+<td>200 <code>[{ id, nombre, articulacion, movimiento, lado, consentimientoVigente, fechaUltimaSesion, relacion }]</code>, con <code>relacion</code> igual a <code>ENCARGADO</code> o <code>ADYACENTE</code></td>
+</tr>
+<tr>
+<td><code>POST /</code></td>
+<td>1</td>
+<td><code>{ rut, nombre, contextoClinico, articulacion, movimiento, lado }</code>. Crea la cuenta pendiente, la ficha con su código interno, la primera versión de la configuración y la credencial</td>
+<td>201 <code>{ id, credencial, expiraEn }</code>; la credencial se muestra una sola vez. 409 con &quot;No fue posible crear la ficha con ese RUT.&quot;</td>
+</tr>
+<tr>
+<td><code>GET /{id}</code></td>
+<td>1</td>
+<td>Ficha: nombre, RUT, contexto clínico, consentimiento vigente, estado de la cuenta, configuración vigente y <code>ultimaSesion</code> (parámetros para precargar P-06). Registra <code>VER_FICHA</code></td>
+<td>200. 404</td>
+</tr>
+<tr>
+<td><code>POST /{id}/consentimiento</code></td>
+<td>1</td>
+<td><code>{ fecha, modalidad, titular, tercero }</code>; <code>tercero</code> (<code>{ nombre, rut, relacion }</code>) solo si el titular es un tercero</td>
+<td>201. 409 si ya hay uno vigente</td>
+</tr>
+<tr>
+<td><code>POST /{id}/credencial</code></td>
+<td>1</td>
+<td>Emite una credencial nueva y borra las anteriores sin usar</td>
+<td>201 <code>{ credencial, expiraEn }</code>. 409 si la cuenta ya está activa</td>
+</tr>
+</tbody></table></div>
+<h2>6. Configuración clínica</h2>
+<div class="tabla"><table>
+<thead>
+<tr>
+<th>Ruta</th>
+<th>Prioridad</th>
+<th>Qué hace</th>
+<th>Respuestas</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>GET /api/pacientes/{id}/configuracion</code></td>
+<td>1</td>
+<td>Versión vigente e historial</td>
+<td>200 <code>{ vigente, historial: [{ version, autor, especialidad, fecha, cambios: [{ parametro, anterior, nuevo }] }] }</code></td>
+</tr>
+<tr>
+<td><code>PUT /api/pacientes/{id}/configuracion</code></td>
+<td>1</td>
+<td>Todos los parámetros de <code>arquitectura.md</code>, sección 4.7, que se ajustan por paciente. Si algo cambió, crea una versión nueva y notifica a los demás especialistas del paciente (las notificaciones son de prioridad 2)</td>
+<td>200 con la versión vigente. 400 si un valor está fuera de rango, por ejemplo un rango objetivo fuera de 0° a 180°</td>
+</tr>
+</tbody></table></div>
+<h2>7. Sesiones</h2>
+<div class="tabla"><table>
+<thead>
+<tr>
+<th>Ruta</th>
+<th>Prioridad</th>
+<th>Qué hace</th>
+<th>Respuestas</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>PUT /api/pacientes/{id}/sesiones/{sesionId}</code></td>
+<td>1</td>
+<td>Guarda una sesión capturada. <code>sesionId</code> lo genera el navegador al iniciar la captura</td>
+<td>201 con el resumen de <code>GET</code>. 200 sin cambios si la sesión ya existía: así un reenvío desde IndexedDB es seguro. 403 <code>CONSENTIMIENTO_REQUERIDO</code>. 400 si los datos no cumplen el formato</td>
+</tr>
+<tr>
+<td><code>GET /api/pacientes/{id}/sesiones/{sesionId}</code></td>
+<td>1</td>
+<td>Resumen para P-08: los datos de RNF-07, si está completa, las métricas, los tramos agrupados por segmento y la reconstrucción. Registra <code>VER_SESION</code></td>
+<td>200. 404</td>
+</tr>
+<tr>
+<td><code>GET /api/pacientes/{id}/sesiones/{sesionId}/captura</code></td>
+<td>1</td>
+<td>Devuelve la sesión con el mismo formato con que se guardó, para regenerarla (RF-06)</td>
+<td>200. 404</td>
+</tr>
+</tbody></table></div>
+<p>Cuerpo del <code>PUT</code>. Los arreglos se muestran con un elemento; en <code>p</code> van los puntos 11 a 32, en ese orden, como <code>[x, y, visibilidad]</code>. <code>inercial</code> es <code>null</code> si la sesión no tuvo sensor.</p>
+<pre><code class="language-json">{
+  &quot;inicio&quot;: &quot;2026-12-28T15:02:10-03:00&quot;,
+  &quot;fin&quot;: &quot;2026-12-28T15:04:31-03:00&quot;,
+  &quot;articulacion&quot;: &quot;RODILLA&quot;,
+  &quot;movimiento&quot;: &quot;FLEXION&quot;,
+  &quot;lado&quot;: &quot;DERECHO&quot;,
+  &quot;repeticionesIndicadas&quot;: 10,
+  &quot;versionAlgoritmo&quot;: &quot;1.0.0&quot;,
+  &quot;parametros&quot;: {
+    &quot;camara&quot;: { &quot;ancho&quot;: 640, &quot;alto&quot;: 480, &quot;fps&quot;: 15 },
+    &quot;rangoObjetivo&quot;: { &quot;minimo&quot;: 0, &quot;maximo&quot;: 120 },
+    &quot;anguloReposo&quot;: 3.1,
+    &quot;factorPermanencia&quot;: 2,
+    &quot;factorVelocidad&quot;: 0.4,
+    &quot;duracionMinimaTramoMs&quot;: 300,
+    &quot;visibilidadMinima&quot;: 0.5,
+    &quot;ventanaSuavizado&quot;: 3,
+    &quot;umbralInicioRepeticion&quot;: 15,
+    &quot;umbralFinRepeticion&quot;: 10,
+    &quot;corteSenalMs&quot;: 200,
+    &quot;correccionCamaraMs&quot;: 0,
+    &quot;incertidumbre&quot;: 5
+  },
+  &quot;puntos&quot;: [
+    { &quot;t&quot;: 0, &quot;p&quot;: [[0.412, 0.305, 0.98]] }
+  ],
+  &quot;inercial&quot;: [
+    { &quot;t&quot;: 12, &quot;ms&quot;: 183245, &quot;acel&quot;: [0.12, 9.71, 0.2], &quot;giro&quot;: [0.4, -12.3, 0.1], &quot;mov&quot;: false }
+  ],
+  &quot;reconstruccion&quot;: [
+    { &quot;t&quot;: 0, &quot;vertices&quot;: [[263.7, 146.4], [270.2, 250.9], [268.0, 352.1]], &quot;angulo&quot;: 4.2, &quot;valido&quot;: true }
+  ],
+  &quot;metricas&quot;: {
+    &quot;anguloMaximo&quot;: 95.2,
+    &quot;anguloMinimo&quot;: 2.8,
+    &quot;velocidadMedia&quot;: 48.1,
+    &quot;repeticionesDetectadas&quot;: 10,
+    &quot;senalPerdida&quot;: 3.5,
+    &quot;duracionMs&quot;: 141000,
+    &quot;velocidadMediaSensor&quot;: 52.3,
+    &quot;tiempoEnMovimientoMs&quot;: 61000
+  },
+  &quot;tramos&quot;: [
+    { &quot;repeticion&quot;: 4, &quot;desde&quot;: 40, &quot;hasta&quot;: 50, &quot;criterio&quot;: &quot;PERMANENCIA&quot;, &quot;tiempoMs&quot;: 820 }
+  ]
+}
+</code></pre>
+<p>El backend comprueba que los ángulos estén entre 0° y 180°, que las marcas de tiempo no retrocedan y que las series no estén vacías, y calcula <code>completa</code> (<code>arquitectura.md</code>, sección 4.3, paso 9). Las métricas que envía el navegador son las oficiales: el backend no las recalcula.</p>
+<h2>8. Evolución y conclusiones</h2>
+<div class="tabla"><table>
+<thead>
+<tr>
+<th>Ruta</th>
+<th>Prioridad</th>
+<th>Qué hace</th>
+<th>Respuestas</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>GET /api/pacientes/{id}/evolucion</code></td>
+<td>1</td>
+<td>Sesiones del movimiento de la ficha, variaciones, avisos y adherencia (<code>arquitectura.md</code>, sección 4.5). Registra <code>VER_EVOLUCION</code></td>
+<td>200, ver el ejemplo</td>
+</tr>
+<tr>
+<td><code>GET /api/pacientes/{id}/conclusiones</code></td>
+<td>1</td>
+<td>Conclusiones publicadas de todos los especialistas y borradores propios, de la más reciente a la más antigua</td>
+<td>200 <code>[{ id, autor: { nombre, especialidad, esEncargado }, adheridaA, observacion, indicaciones, estado, fecha }]</code></td>
+</tr>
+<tr>
+<td><code>POST /api/pacientes/{id}/conclusiones</code></td>
+<td>1</td>
+<td><code>{ observacion, indicaciones, adheridaA, publicar }</code>. Con <code>publicar</code> falso queda en borrador. <code>adheridaA</code> es opcional y debe ser una conclusión publicada del encargado</td>
+<td>201. 400 si ambos textos están vacíos</td>
+</tr>
+<tr>
+<td><code>PUT /api/pacientes/{id}/conclusiones/{conclusionId}</code></td>
+<td>1</td>
+<td>Edita un borrador propio</td>
+<td>200. 409 si ya está publicada</td>
+</tr>
+<tr>
+<td><code>POST /api/pacientes/{id}/conclusiones/{conclusionId}/publicar</code></td>
+<td>1</td>
+<td>Publica un borrador propio con la fecha actual</td>
+<td>200. 409 si ya está publicada</td>
+</tr>
+</tbody></table></div>
+<p>Ejemplo de evolución. Una sesión incompleta trae <code>&quot;completa&quot;: false</code> y <code>&quot;variacion&quot;: null</code>; la primera sesión completa también trae <code>variacion</code> nula.</p>
+<pre><code class="language-json">{
+  &quot;articulacion&quot;: &quot;RODILLA&quot;,
+  &quot;movimiento&quot;: &quot;FLEXION&quot;,
+  &quot;lado&quot;: &quot;DERECHO&quot;,
+  &quot;rangoObjetivo&quot;: { &quot;minimo&quot;: 0, &quot;maximo&quot;: 120 },
+  &quot;sesiones&quot;: [
+    {
+      &quot;id&quot;: &quot;8f0c2d4e-…&quot;,
+      &quot;fecha&quot;: &quot;2026-12-28T15:02:10-03:00&quot;,
+      &quot;completa&quot;: true,
+      &quot;repeticiones&quot;: { &quot;indicadas&quot;: 10, &quot;detectadas&quot;: 10 },
+      &quot;anguloMaximo&quot;: { &quot;valor&quot;: 95.2, &quot;incertidumbre&quot;: 5.0 },
+      &quot;variacion&quot;: { &quot;diferencia&quot;: 6.1, &quot;incertidumbre&quot;: 5.0, &quot;detectable&quot;: true },
+      &quot;tramos&quot;: [{ &quot;desde&quot;: 40, &quot;hasta&quot;: 50, &quot;repeticiones&quot;: 4 }]
+    }
+  ],
+  &quot;basal&quot;: { &quot;sesionId&quot;: &quot;1b2e7a90-…&quot;, &quot;anguloMaximo&quot;: { &quot;valor&quot;: 71.0, &quot;incertidumbre&quot;: 5.0 } },
+  &quot;avisos&quot;: {
+    &quot;estancamiento&quot;: { &quot;activo&quot;: false, &quot;umbral&quot;: 3 },
+    &quot;retrocesoSostenido&quot;: { &quot;activo&quot;: false, &quot;umbral&quot;: 2 },
+    &quot;rangoObjetivoAlcanzado&quot;: false
+  },
+  &quot;adherencia&quot;: { &quot;realizadas&quot;: 6, &quot;indicadas&quot;: 8, &quot;periodoDias&quot;: 30 }
+}
+</code></pre>
+<p>Los nombres de los avisos son los de las definiciones de <code>requerimientos.md</code>. En pantalla, P-09 los muestra con redacción descriptiva.</p>
+<h2>9. Panel del paciente (<code>/api/mi-panel</code>)</h2>
+<div class="tabla"><table>
+<thead>
+<tr>
+<th>Ruta</th>
+<th>Prioridad</th>
+<th>Qué hace</th>
+<th>Respuestas</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>GET /api/mi-panel</code></td>
+<td>1</td>
+<td>Contenido de P-11, en el orden en que se muestra</td>
+<td>200, ver el ejemplo</td>
+</tr>
+<tr>
+<td><code>GET /api/mi-panel/historial</code></td>
+<td>1</td>
+<td>Contenido de P-12: todas las conclusiones publicadas y todas las sesiones completas, de la más reciente a la más antigua</td>
+<td>200</td>
+</tr>
+<tr>
+<td><code>GET /api/mi-panel/sesiones/{sesionId}</code></td>
+<td>1</td>
+<td>Reconstrucción, métricas y tramos de una sesión propia, para verla en P-12</td>
+<td>200. 404</td>
+</tr>
+</tbody></table></div>
+<p>Reglas: nunca devuelve borradores (RF-08); si la adherencia está oculta para el paciente, la clave <code>adherencia</code> no aparece (RF-09); sin conclusiones publicadas, <code>conclusionEncargado</code> es <code>null</code> y la web informa que aún no hay comentarios profesionales (CU-07); la evolución incluye solo sesiones completas.</p>
+<pre><code class="language-json">{
+  &quot;conclusionEncargado&quot;: {
+    &quot;autor&quot;: &quot;Camila Rojas&quot;,
+    &quot;especialidad&quot;: &quot;Kinesiología&quot;,
+    &quot;fecha&quot;: &quot;2026-12-28T16:00:00-03:00&quot;,
+    &quot;observacion&quot;: &quot;&lt;texto escrito por la especialista encargada&gt;&quot;,
+    &quot;indicaciones&quot;: &quot;&lt;texto escrito por la especialista encargada&gt;&quot;,
+    &quot;adheridas&quot;: [
+      {
+        &quot;autor&quot;: &quot;Daniela Muñoz&quot;,
+        &quot;especialidad&quot;: &quot;Enfermería&quot;,
+        &quot;fecha&quot;: &quot;2026-12-28T17:10:00-03:00&quot;,
+        &quot;observacion&quot;: &quot;&lt;texto escrito por la especialista adyacente&gt;&quot;,
+        &quot;indicaciones&quot;: &quot;&quot;
+      }
+    ]
+  },
+  &quot;conclusionesAdyacentes&quot;: [],
+  &quot;ultimaMedicion&quot;: {
+    &quot;fecha&quot;: &quot;2026-12-28T15:02:10-03:00&quot;,
+    &quot;anguloMaximo&quot;: { &quot;valor&quot;: 95.2, &quot;incertidumbre&quot;: 5.0 },
+    &quot;variacion&quot;: { &quot;incertidumbre&quot;: 5.0, &quot;detectable&quot;: false }
+  },
+  &quot;evolucion&quot;: [
+    { &quot;fecha&quot;: &quot;2026-12-28T15:02:10-03:00&quot;, &quot;anguloMaximo&quot;: { &quot;valor&quot;: 95.2, &quot;incertidumbre&quot;: 5.0 } }
+  ],
+  &quot;rangoObjetivo&quot;: { &quot;minimo&quot;: 0, &quot;maximo&quot;: 120 },
+  &quot;adherencia&quot;: { &quot;realizadas&quot;: 6, &quot;indicadas&quot;: 8, &quot;periodoDias&quot;: 30 }
+}
+</code></pre>
+<p><code>conclusionesAdyacentes</code> trae la conclusión publicada más reciente, no adherida, de cada especialista adyacente.</p>
+<h2>10. Equipo, notificaciones y datos personales (prioridad 2)</h2>
+<div class="tabla"><table>
+<thead>
+<tr>
+<th>Ruta</th>
+<th>Qué hace</th>
+<th>Respuestas</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>GET /api/equipo/adyacentes</code></td>
+<td>Adyacentes activos del encargado</td>
+<td>200 <code>[{ asignacionId, vinculoId, nombre, especialidad, asignadoEn }]</code></td>
+</tr>
+<tr>
+<td><code>GET /api/equipo/especialistas</code></td>
+<td>Especialistas con vínculo activo en la institución, para elegir en P-13</td>
+<td>200</td>
+</tr>
+<tr>
+<td><code>POST /api/equipo/adyacentes</code></td>
+<td><code>{ vinculoId }</code>. Asigna un adyacente (RF-10)</td>
+<td>201. 409 si el vínculo está inactivo, es de otra institución o ya está asignado</td>
+</tr>
+<tr>
+<td><code>DELETE /api/equipo/adyacentes/{asignacionId}</code></td>
+<td>Revoca la asignación; el acceso se pierde en la petición siguiente</td>
+<td>204</td>
+</tr>
+<tr>
+<td><code>GET /api/notificaciones</code></td>
+<td>Notificaciones del especialista</td>
+<td>200 <code>[{ id, tipo, paciente: { id, nombre }, emisor: { nombre, especialidad }, cambios, motivo, fecha, leida }]</code></td>
+</tr>
+<tr>
+<td><code>POST /api/notificaciones/{id}/leida</code></td>
+<td>Marca una notificación como leída</td>
+<td>204</td>
+</tr>
+<tr>
+<td><code>POST /api/notificaciones/{id}/solicitar-revision</code></td>
+<td><code>{ motivo }</code>, opcional. Avisa al autor del cambio (RF-11)</td>
+<td>201. 409 si ya se pidió</td>
+</tr>
+<tr>
+<td><code>GET /api/pacientes/{id}/accesos</code></td>
+<td>Registro de accesos de la ficha (RNF-07)</td>
+<td>200 <code>[{ fecha, especialista, especialidad, accion }]</code></td>
+</tr>
+<tr>
+<td><code>POST /api/pacientes/{id}/desbloquear</code></td>
+<td>Desbloquea la cuenta del paciente</td>
+<td>204</td>
+</tr>
+</tbody></table></div>
+<p>Cada derecho de la Ley 21.719 tiene una operación en la ficha del paciente, a cargo del encargado y registrada en el registro de accesos (RNF-03):</p>
+<div class="tabla"><table>
+<thead>
+<tr>
+<th>Derecho</th>
+<th>Operación</th>
+<th>Ruta</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Acceso y portabilidad</td>
+<td>Exportar la ficha completa en JSON, con las sesiones en el formato del <code>PUT</code>. La web ofrece además una vista imprimible. Es también la única forma de llevar los datos a otra institución</td>
+<td><code>GET /api/pacientes/{id}/exportacion</code></td>
+</tr>
+<tr>
+<td>Rectificación</td>
+<td>Corregir el nombre, el RUT o el contexto clínico</td>
+<td><code>PATCH /api/pacientes/{id}</code></td>
+</tr>
+<tr>
+<td>Oposición</td>
+<td>Revocar el consentimiento, lo que bloquea nuevas capturas</td>
+<td><code>DELETE /api/pacientes/{id}/consentimiento</code></td>
+</tr>
+<tr>
+<td>Supresión</td>
+<td>Borrar la ficha, la cuenta, las conclusiones, la configuración y todas las sesiones (<code>modelo-datos.md</code>, sección 4)</td>
+<td><code>DELETE /api/pacientes/{id}</code></td>
+</tr>
+</tbody></table></div>
+</div>
+<p class="volver"><a href="#inicio">Volver al índice de anexos</a></p>
+</section>
+<section class="anexo tarjeta" id="anexo-F" aria-labelledby="titulo-F">
+<header class="anexo-cabecera"><span class="letra" aria-hidden="true">F</span><h1 id="titulo-F">Anexo F. Planificación y carta Gantt</h1></header>
+<p class="fuente">Fuente: repositorio kinestial-docs, <a href="https://github.com/Comprension-del-contexto-social/kinestial-docs/blob/main/gestion/planificacion.md">gestion/planificacion.md</a>.</p>
+<div class="doc"><h1>Kinestial: Planificación y cronograma</h1>
+<p><strong>Versión:</strong> 5, 7 de diciembre de 2026
+<strong>Responsable:</strong> Daniel Palma (coordinación)</p>
+<p>Esta planificación se reconstruyó el 3 de diciembre de 2026, al terminar el paro federado que suspendió las actividades desde la segunda mitad de octubre hasta el 2 de diciembre. Sus fechas siguen la planificación del curso que se publicó en el campus virtual después del paro. Se distingue lo <strong>ejecutado</strong>, cuyas fechas se pueden comprobar en los documentos del proyecto, de lo <strong>planificado</strong> desde la reanudación. El seguimiento diario de las tareas se lleva en el tablero de GitHub Projects de la organización.</p>
+<h2>1. Hitos del curso</h2>
+<div class="tabla"><table>
+<thead>
+<tr>
+<th>Fecha</th>
+<th>Hito</th>
+<th>Estado</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>25/09/2026</td>
+<td>Avance 1: propuesta, maquetas y repositorio</td>
+<td>Entregado</td>
+</tr>
+<tr>
+<td>02/10/2026</td>
+<td>Actividad 5: validación y refinamiento de requerimientos</td>
+<td>Entregada</td>
+</tr>
+<tr>
+<td>16/10/2026</td>
+<td>Actividad 6: especificación de requerimientos y prototipo en Figma</td>
+<td>Entregada</td>
+</tr>
+<tr>
+<td>19/10/2026 al 02/12/2026</td>
+<td>Paro federado, sin actividades</td>
+<td></td>
+</tr>
+<tr>
+<td>07/12/2026</td>
+<td>Informe de avance y estado del proyecto</td>
+<td>Pendiente</td>
+</tr>
+<tr>
+<td>18/12/2026</td>
+<td>Avance 2: presentación de la propuesta final, requerimientos y Figma</td>
+<td>Pendiente</td>
+</tr>
+<tr>
+<td>08/01/2027</td>
+<td>Avance 3: presentación del prototipo final y entrega de la documentación</td>
+<td>Pendiente</td>
+</tr>
+</tbody></table></div>
+<h2>2. Vista general del semestre</h2>
+<figure class="diagrama"><a href="img/diagramas/gantt-semestre.svg" target="_blank" rel="noopener" title="Abrir el diagrama en tamaño completo"><img src="img/diagramas/gantt-semestre.svg" alt="Vista general del semestre (sección 2)" width="917" height="382" loading="lazy"></a>
+<figcaption>Figura F.1. Vista general del semestre (sección 2). <a class="ampliar" href="img/diagramas/gantt-semestre.svg" target="_blank" rel="noopener">Abrir en tamaño completo</a></figcaption></figure>
+<h2>3. Fase 1: lo ejecutado antes del paro</h2>
+<figure class="diagrama"><a href="img/diagramas/gantt-fase-1.svg" target="_blank" rel="noopener" title="Abrir el diagrama en tamaño completo"><img src="img/diagramas/gantt-fase-1.svg" alt="Fase 1, lo ejecutado antes del paro (sección 3)" width="959" height="406" loading="lazy"></a>
+<figcaption>Figura F.2. Fase 1, lo ejecutado antes del paro (sección 3). <a class="ampliar" href="img/diagramas/gantt-fase-1.svg" target="_blank" rel="noopener">Abrir en tamaño completo</a></figcaption></figure>
+<h2>4. Fase 2: recuperación hasta el Avance 2</h2>
+<p>Desde el 10 de diciembre, Daniel Palma trabaja a distancia. Por eso las diapositivas y el guion del Avance 2 quedan listos antes de esa fecha. Cada avance lo expone un integrante distinto: Daniel Palma expuso el Avance 1, Rocío Pérez expone el Avance 2 y Fernando Jélvez, el Avance 3.</p>
+<figure class="diagrama"><a href="img/diagramas/gantt-fase-2.svg" target="_blank" rel="noopener" title="Abrir el diagrama en tamaño completo"><img src="img/diagramas/gantt-fase-2.svg" alt="Fase 2, recuperación hasta el Avance 2 (sección 4)" width="982" height="626" loading="lazy"></a>
+<figcaption>Figura F.3. Fase 2, recuperación hasta el Avance 2 (sección 4). <a class="ampliar" href="img/diagramas/gantt-fase-2.svg" target="_blank" rel="noopener">Abrir en tamaño completo</a></figcaption></figure>
+<h2>5. Detalle de tareas</h2>
+<div class="tabla"><table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Tarea</th>
+<th>Responsable</th>
+<th>Inicio</th>
+<th>Fin</th>
+<th>Depende de</th>
+<th>Estado</th>
+<th>Evidencia</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>h0</td>
+<td>Avance 1: propuesta, maquetas y repositorio</td>
+<td>Equipo</td>
+<td>25/09</td>
+<td>25/09</td>
+<td></td>
+<td>Hecho</td>
+<td>Entrega del Avance 1</td>
+</tr>
+<tr>
+<td>h1</td>
+<td>Maquetas de referencia (8 pantallas)</td>
+<td>Rocío Pérez</td>
+<td>01/10</td>
+<td>01/10</td>
+<td>h0</td>
+<td>Hecho</td>
+<td><code>docs/casos-de-uso.md</code>, sección 7</td>
+</tr>
+<tr>
+<td>h2</td>
+<td>Actividad 5: validación y refinamiento de requerimientos</td>
+<td>Equipo</td>
+<td>02/10</td>
+<td>02/10</td>
+<td>h0</td>
+<td>Hecho</td>
+<td>Informe de la Actividad 5</td>
+</tr>
+<tr>
+<td>h3</td>
+<td>Reunión de validación con la contraparte</td>
+<td>Daniel Palma</td>
+<td>05/10</td>
+<td>05/10</td>
+<td>h2</td>
+<td>Hecho</td>
+<td>Acta (r5)</td>
+</tr>
+<tr>
+<td>h4</td>
+<td>Registro de cambios y decisiones D1 a D8</td>
+<td>Daniel Palma</td>
+<td>06/10</td>
+<td>09/10</td>
+<td>h3</td>
+<td>Hecho</td>
+<td><code>docs/decisiones.md</code></td>
+</tr>
+<tr>
+<td>h5</td>
+<td>Casos de uso v2 y documento de contexto</td>
+<td>Daniel Palma</td>
+<td>10/10</td>
+<td>15/10</td>
+<td>h4</td>
+<td>Hecho</td>
+<td><code>docs/casos-de-uso.md</code>, <code>docs/contexto.md</code></td>
+</tr>
+<tr>
+<td>h6</td>
+<td>Actividad 6: especificación de requerimientos y prototipo en Figma</td>
+<td>Equipo (Figma: Rocío Pérez)</td>
+<td>16/10</td>
+<td>16/10</td>
+<td>h4, h5</td>
+<td>Entregado; el Figma se aparta de la especificación</td>
+<td><code>docs/requerimientos.md</code>, <code>docs/figma/</code></td>
+</tr>
+<tr>
+<td></td>
+<td>Paro federado</td>
+<td></td>
+<td>19/10</td>
+<td>02/12</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>r1</td>
+<td>Diagnóstico del estado del proyecto y de la rúbrica</td>
+<td>Daniel Palma</td>
+<td>03/12</td>
+<td>03/12</td>
+<td></td>
+<td>Hecho</td>
+<td>Este documento</td>
+</tr>
+<tr>
+<td>r3</td>
+<td>Repositorio de documentación y tablero en GitHub</td>
+<td>Daniel Palma</td>
+<td>04/12</td>
+<td>07/12</td>
+<td>r1</td>
+<td>Hecho</td>
+<td>Repositorio <code>kinestial-docs</code> y tablero de la organización</td>
+</tr>
+<tr>
+<td>r5</td>
+<td>Acta de la reunión del 5/10</td>
+<td>Daniel Palma</td>
+<td>04/12</td>
+<td>04/12</td>
+<td>h3</td>
+<td>Hecho</td>
+<td><code>docs/actas/2026-10-05-acta-contraparte.md</code></td>
+</tr>
+<tr>
+<td>r6</td>
+<td>Cerrar el diseño técnico del prototipo: arquitectura, modelo de datos, contrato de API y protocolo del sensor</td>
+<td>Daniel Palma</td>
+<td>04/12</td>
+<td>07/12</td>
+<td>r1</td>
+<td>Hecho</td>
+<td><code>docs/adr/0001-cierre-diseno-tecnico.md</code></td>
+</tr>
+<tr>
+<td>r7</td>
+<td>Redacción del informe por secciones</td>
+<td>Equipo</td>
+<td>07/12</td>
+<td>07/12</td>
+<td>r1</td>
+<td>Pendiente</td>
+<td><code>docs/informe/</code></td>
+</tr>
+<tr>
+<td>r8</td>
+<td>Ensamblaje, anexos y revisión del informe</td>
+<td>Daniel Palma</td>
+<td>07/12</td>
+<td>07/12</td>
+<td>r5, r7</td>
+<td>Pendiente</td>
+<td><code>docs/informe/</code></td>
+</tr>
+<tr>
+<td>r9</td>
+<td><strong>Entrega del informe de avance</strong></td>
+<td>Daniel Palma</td>
+<td>07/12</td>
+<td>07/12</td>
+<td>r8</td>
+<td>Pendiente</td>
+<td>Informe en PDF</td>
+</tr>
+<tr>
+<td>r10</td>
+<td>Correcciones del Figma, bloque A</td>
+<td>Rocío Pérez</td>
+<td>04/12</td>
+<td>09/12</td>
+<td>r1</td>
+<td>Pendiente</td>
+<td>Archivo de Figma</td>
+</tr>
+<tr>
+<td>r11</td>
+<td>Correcciones del Figma, bloque B</td>
+<td>Rocío Pérez</td>
+<td>10/12</td>
+<td>11/12</td>
+<td>r10</td>
+<td>Pendiente</td>
+<td>Archivo de Figma</td>
+</tr>
+<tr>
+<td>r12</td>
+<td>Diapositivas y guion del Avance 2</td>
+<td>Daniel Palma</td>
+<td>08/12</td>
+<td>09/12</td>
+<td>r9</td>
+<td>Pendiente</td>
+<td>Archivo de la presentación</td>
+</tr>
+<tr>
+<td>r13</td>
+<td>Capturas del Figma final en las diapositivas</td>
+<td>Rocío Pérez</td>
+<td>12/12</td>
+<td>16/12</td>
+<td>r11, r12</td>
+<td>Pendiente</td>
+<td>Archivo de la presentación</td>
+</tr>
+<tr>
+<td>r14</td>
+<td>Ensayo de la exposición</td>
+<td>Equipo (Daniel Palma a distancia)</td>
+<td>17/12</td>
+<td>17/12</td>
+<td>r13</td>
+<td>Pendiente</td>
+<td></td>
+</tr>
+<tr>
+<td>r15</td>
+<td><strong>Exposición del Avance 2</strong></td>
+<td>Rocío Pérez</td>
+<td>18/12</td>
+<td>18/12</td>
+<td>r14</td>
+<td>Pendiente</td>
+<td></td>
+</tr>
+</tbody></table></div>
+<h2>6. Fase 3: construcción (21 de diciembre al 8 de enero)</h2>
+<p>La fase termina con el Avance 3, el 8 de enero de 2027. El alcance del prototipo, en dos prioridades, está en <code>docs/arquitectura.md</code>, sección 1, y las tareas se detallan en el tablero después del Avance 2. El plazo es corto: incluye los feriados del 25 de diciembre y del 1 de enero, y la evaluación teórica 3 del 4 de enero. Daniel Palma participa a distancia durante toda la fase.</p>
+<div class="tabla"><table>
+<thead>
+<tr>
+<th>Tarea</th>
+<th>Responsable</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Prueba de concepto de la estimación de poses contra un goniómetro (validar el margen de ±5° y la frecuencia de la cámara)</td>
+<td>Daniel Palma</td>
+</tr>
+<tr>
+<td>Firmware del sensor y middleware puente según <code>docs/protocolo-sensor.md</code>, con su prueba de sincronía</td>
+<td>Fernando Jélvez</td>
+</tr>
+<tr>
+<td>Backend (Spring Boot) de prioridad 1, según <code>docs/modelo-datos.md</code> y <code>docs/contrato-api.md</code></td>
+<td>Fernando Jélvez</td>
+</tr>
+<tr>
+<td>Frontend (Astro): sistema de diseño, componentes, vistas e isla de captura</td>
+<td>Daniel Palma</td>
+</tr>
+<tr>
+<td>Documentación final para el Avance 3</td>
+<td>Equipo</td>
+</tr>
+<tr>
+<td>Exposición del Avance 3</td>
+<td>Fernando Jélvez</td>
+</tr>
+</tbody></table></div>
+<h2>7. Riesgos</h2>
+<div class="tabla"><table>
+<thead>
+<tr>
+<th>Riesgo</th>
+<th>Efecto</th>
+<th>Mitigación</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>El coordinador está fuera de Chile desde el 10 de diciembre hasta marzo</td>
+<td>No puede asistir a las exposiciones ni a reuniones presenciales</td>
+<td>Diapositivas y guion del Avance 2 listos antes del 10/12. Rocío Pérez expone el Avance 2 y Fernando Jélvez, el Avance 3. La coordinación sigue por GitHub y Discord, y Daniel Palma participa en los ensayos por videollamada</td>
+</tr>
+<tr>
+<td>Tareas asignadas que no reciben respuesta</td>
+<td>Atraso en entregables con fecha fija</td>
+<td>Plazos cortos con punto de control. Si un plazo vence sin avance, la tarea se reasigna y el cambio queda registrado en el tablero</td>
+</tr>
+<tr>
+<td>El margen de ±5° no está validado</td>
+<td>El RNF-01 podría no cumplirse</td>
+<td>Prueba de concepto al inicio de la Fase 3</td>
+</tr>
+<tr>
+<td>La Fase 3 dura tres semanas, con dos feriados y una evaluación</td>
+<td>El prototipo final podría quedar incompleto</td>
+<td>El alcance se ordena en dos prioridades (<code>docs/arquitectura.md</code>, sección 1), y la segunda se aborda solo con la primera terminada</td>
+</tr>
+</tbody></table></div>
+<h2>8. Historial de versiones</h2>
+<div class="tabla"><table>
+<thead>
+<tr>
+<th>Versión</th>
+<th>Fecha</th>
+<th>Cambio</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1</td>
+<td>03/12/2026</td>
+<td>Línea base reconstruida tras el paro</td>
+</tr>
+<tr>
+<td>2</td>
+<td>03/12/2026</td>
+<td>Se incorpora la planificación del curso actualizada (Avance 2 el 18/12 y Avance 3 el 08/01/2027) y el plan se extiende hasta la exposición</td>
+</tr>
+<tr>
+<td>3</td>
+<td>04/12/2026</td>
+<td>Se confirman las fechas de la Fase 1. Se quita la revisión del Figma con la contraparte. La preparación del Avance 2 se ajusta al viaje del coordinador: diapositivas antes del 10/12 y exposición a cargo de Rocío Pérez. Se renumeran las tareas r6 a r15</td>
+</tr>
+<tr>
+<td>4</td>
+<td>07/12/2026</td>
+<td>Se quitan las tareas r2 (la reunión de equipo no se realizó; las tareas se asignaron directamente) y r4. La redacción y el ensamblaje del informe se concentran el 07/12, y los anexos de diseño técnico van como borradores sin validar. El repositorio y el tablero quedan creados (r3)</td>
+</tr>
+<tr>
+<td>5</td>
+<td>07/12/2026</td>
+<td>La tarea r6 se reasigna a Daniel Palma, que cierra el diseño técnico del prototipo: versión 1 de la arquitectura, el modelo de datos y el contrato de API, protocolo del sensor y ADR 0001. El alcance de la Fase 3 queda definido en la arquitectura</td>
+</tr>
+</tbody></table></div>
+</div>
+<p class="volver"><a href="#inicio">Volver al índice de anexos</a></p>
+</section>
+<section class="anexo tarjeta" id="anexo-G" aria-labelledby="titulo-G">
+<header class="anexo-cabecera"><span class="letra" aria-hidden="true">G</span><h1 id="titulo-G">Anexo G. Acta de la reunión con la contraparte del 5 de octubre de 2026</h1></header>
+<p class="fuente">Fuente: repositorio kinestial-docs, <a href="https://github.com/Comprension-del-contexto-social/kinestial-docs/blob/main/actas/2026-10-05-acta-contraparte.md">actas/2026-10-05-acta-contraparte.md</a>.</p>
+<div class="doc"><h1>Acta de reunión con la contraparte</h1>
+<p><strong>Proyecto:</strong> Kinestial
+<strong>Curso:</strong> ICC710 Comprensión del Contexto Social, UFRO, 2026</p>
+<p><strong>Fecha:</strong> lunes 5 de octubre de 2026
+<strong>Hora:</strong> 10:11 a.m.
+<strong>Lugar:</strong> Universidad de La Frontera
+<strong>Duración:</strong> 35 minutos
+<strong>Asistentes:</strong> profesor Francisco Escobar, contraparte del proyecto, y Daniel Palma, líder técnico del equipo
+<strong>Registro:</strong> grabación de audio consensuada para uso interno del equipo</p>
+<h2>Objetivo</h2>
+<p>Presentar la propuesta del proyecto a la contraparte y validar con ella los requerimientos en su versión de ese momento: nueve funcionales y ocho no funcionales.</p>
+<h2>Desarrollo</h2>
+<p>Daniel presentó la propuesta y leyó los requerimientos uno por uno, y la contraparte comentó cada bloque. Entre paréntesis va el minuto de la grabación en que se trata cada tema.</p>
+<h3>Propuesta y modelo de negocio</h3>
+<ol>
+<li>La contraparte confirmó que el proyecto aborda la rehabilitación por traumatismos en general y no la problemática oncológica, que corresponde a otro grupo (00:11).</li>
+<li>La plataforma web se vende a una institución o a un especialista, y el especialista inscribe a sus pacientes y lleva su seguimiento. Ante la pregunta de la contraparte, se aclaró que es una aplicación multitenant y no de marca blanca (01:57).</li>
+<li>La contraparte advirtió que las instituciones de salud no pueden compartir datos entre sí, como mostró el caso de farmacias e isapres. Las notas, los avances y el seguimiento de un paciente solo pueden salir de una institución mediante una exportación que el profesional genera de forma manual (02:28). El equipo ya lo tenía considerado.</li>
+<li>Daniel leyó la problemática y el objetivo general del proyecto (04:08).</li>
+</ol>
+<h3>Requerimientos funcionales</h3>
+<ol start="5">
+<li><strong>Visualización en tiempo real.</strong> La contraparte explicó el concepto de <em>near real-time</em>: el tiempo real depende de qué tan oportuno debe ser el dato en cada contexto, no de la velocidad. Durante el ejercicio ni el paciente ni el especialista miran el dato, así que el retraso puede ser irrelevante (05:59 a 08:18).</li>
+<li><strong>Visualizador.</strong> Lo consideró importante para que el paciente entienda qué movimiento le molesta (08:36). Pidió tener en cuenta que la mejora no suele ser lineal: avanza y luego se estabiliza cerca de un punto óptimo (09:23). Propuso definir ese punto óptimo para cada paciente, de modo que si lo alcanza se pueda considerar listo (10:06). Daniel indicó que corresponde al rango que configura el especialista en el RF-02.</li>
+<li><strong>Especialistas por paciente.</strong> El modelo solo consideraba varios pacientes por especialista. La contraparte pidió una relación de muchos a muchos, por los reemplazos y porque un paciente puede tener especialistas complementarios, como kinesiólogo, terapeuta o nutricionista. Un nutricionista, por ejemplo, no revisa el movimiento, pero puede complementar el informe (10:37 a 12:30).</li>
+<li><strong>Constancia del paciente.</strong> Daniel planteó eliminar este requerimiento porque no le parecía funcional. La contraparte pidió mantenerlo, reformulado como un indicador de adherencia al tratamiento (13:48 a 14:44).</li>
+<li>La contraparte aprobó el conjunto de requerimientos funcionales (14:48).</li>
+</ol>
+<h3>Requerimientos no funcionales y captura</h3>
+<ol start="10">
+<li><strong>Margen de error.</strong> Daniel presentó ±10° como valor por confirmar con la contraparte (14:49). La contraparte no fijó una cifra y señaló que, para medir bien, el acelerómetro tiene que complementarse con una cámara (15:44).</li>
+<li><strong>Cámara y acelerómetro.</strong> Con un modelo de estimación de poses, la cámara permite comparar la postura del paciente con un esqueleto base que representa el objetivo. El acelerómetro mide la velocidad con que se llega al ángulo y el esfuerzo, por lo que es complementario (16:04 a 18:01).</li>
+<li><strong>Equipos.</strong> El sensor es del paciente y la cámara es responsabilidad del especialista (19:08 a 20:45). La cámara puede ser un teléfono en trípode o palo selfie con iluminación, una webcam con cable, un teléfono conectado por wifi o una cámara de profundidad (20:46 a 21:38).</li>
+<li><strong>Costo.</strong> En salud el presupuesto no es la restricción principal, pero el bajo costo importa en los centros con menos recursos. La contraparte comparó una clínica privada, como la Alemana, con el consultorio Miraflores: una solución de bajo costo y suficientemente precisa sirve para todos (22:02 a 24:41).</li>
+<li>Usar la cámara del teléfono desde una plataforma web es viable; existen herramientas web de realidad aumentada (25:23).</li>
+<li><strong>Middleware.</strong> El sensor necesita un puente para enviar sus datos a la plataforma web (26:10 a 26:41). Conviene procesar lo máximo posible en el dispositivo, sin dejar de almacenar los datos, porque podrían servir para estudios futuros (26:44 a 27:00). Para controlar los tiempos basta con detectar si hay movimiento o no y contrastarlo con la cámara mediante marcas de tiempo (27:22 a 28:15).</li>
+<li><strong>Latencia.</strong> Los 500 ms son un valor generoso, pensado para el peor caso. Como los datos no se miran durante el ejercicio, la latencia no es crítica (28:35 a 30:18).</li>
+<li><strong>Protección de datos</strong> según la Ley 21.719: sin observaciones (30:19).</li>
+<li><strong>Representación del movimiento.</strong> La contraparte recomendó no complicarse con el 3D, porque el movimiento de cada articulación es bidimensional, incluso el del hombro. Mencionó los gemelos digitales como alternativa (31:14 a 32:20).</li>
+<li><strong>Eficiencia clínica y no interpretación:</strong> sin observaciones (32:20 a 33:30).</li>
+<li><strong>Trazabilidad.</strong> Los parámetros se definirán junto con el modelo de datos, tema de la clase siguiente de la contraparte (33:45).</li>
+<li><strong>Configuración clínica.</strong> Más que restringir quién puede establecerla, importa registrar quién la estableció. Debe haber un encargado por paciente, y los demás especialistas pueden visar la configuración o pedir una corrección (34:20 a 34:48).</li>
+<li>Daniel propuso que cada paciente tenga un especialista encargado y que este tenga especialistas adyacentes con acceso a sus pacientes. La contraparte lo dejó a criterio del equipo (34:55 a 35:15).</li>
+</ol>
+<h2>Acuerdos</h2>
+<p>Los números de cambio y de decisión remiten a <code>decisiones.md</code>; los requerimientos, a <code>requerimientos.md</code>.</p>
+<div class="tabla"><table>
+<thead>
+<tr>
+<th>N.º</th>
+<th>Acuerdo</th>
+<th>Dónde quedó</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1</td>
+<td>Los datos no se comparten entre instituciones y solo salen por una exportación del profesional</td>
+<td>Cambio 14; RF-01, RNF-03</td>
+</tr>
+<tr>
+<td>2</td>
+<td>El producto se centra en la revisión posterior de la sesión; la latencia no es crítica y 500 ms es un techo</td>
+<td>Cambio 9; D1; RNF-02</td>
+</tr>
+<tr>
+<td>3</td>
+<td>El rango objetivo de cada paciente funciona como criterio de alta</td>
+<td>RF-02</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Relación de muchos a muchos entre especialistas y pacientes, con un encargado por paciente y especialistas adyacentes</td>
+<td>Cambios 10, 11 y 16; D4; RF-08, RF-10</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Se usa &quot;especialista&quot; en lugar de &quot;kinesiólogo&quot;</td>
+<td>Cambio 15</td>
+</tr>
+<tr>
+<td>6</td>
+<td>La constancia se mantiene como indicador de adherencia al tratamiento</td>
+<td>RF-09</td>
+</tr>
+<tr>
+<td>7</td>
+<td>La cámara mide el ángulo; el acelerómetro, la velocidad y el tiempo</td>
+<td>Cambios 1, 2 y 7; D7</td>
+</tr>
+<tr>
+<td>8</td>
+<td>El sensor es del paciente y la cámara, del especialista</td>
+<td>Cambios 3 y 4</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Un middleware conecta el sensor con la web; se procesa en el dispositivo y se conservan los datos</td>
+<td>Cambios 5 y 6</td>
+</tr>
+<tr>
+<td>10</td>
+<td>La representación del movimiento es 2D</td>
+<td>Cambio 8; RNF-04</td>
+</tr>
+<tr>
+<td>11</td>
+<td>Toda configuración clínica registra quién la estableció, y los demás especialistas pueden pedir una corrección</td>
+<td>Cambios 12 y 13; RF-11, RNF-08</td>
+</tr>
+</tbody></table></div>
+<h2>Pendientes</h2>
+<ul>
+<li>Mostrar el prototipo en Figma a la contraparte (35:17). Quedó para otra reunión, que no se realizó.</li>
+<li>Definir los parámetros de trazabilidad junto con el modelo de datos (33:45). Quedó registrado como D5.</li>
+<li>Fijar el margen de error angular, ya que la contraparte no dio una cifra (14:49).</li>
+</ul>
+<h2>Observaciones</h2>
+<p>Tres decisiones de <code>decisiones.md</code> no salen de esta reunión; las tomó el equipo después:</p>
+<ul>
+<li><strong>D3, margen de error de ±5°.</strong> En la reunión se presentó ±10° y la contraparte no dio una cifra.</li>
+<li><strong>D2, uso secundario de los datos fuera del alcance del prototipo.</strong> La contraparte sugirió conservar los datos para estudios futuros (27:00). El sistema los conserva, pero el prototipo no los usa con otros fines.</li>
+<li><strong>D8, no almacenar video.</strong> No se trató en la reunión.</li>
+</ul>
+</div>
+<p class="volver"><a href="#inicio">Volver al índice de anexos</a></p>
+</section>
+<section class="anexo tarjeta" id="anexo-H" aria-labelledby="titulo-H">
+<header class="anexo-cabecera"><span class="letra" aria-hidden="true">H</span><h1 id="titulo-H">Anexo H. Trazabilidad de requerimientos a pantallas</h1></header>
+<p class="fuente">Fuente: repositorio kinestial-docs, <a href="https://github.com/Comprension-del-contexto-social/kinestial-docs/blob/main/casos-de-uso.md">casos-de-uso.md</a> (sección 4).</p>
+<h2>4. Trazabilidad requerimiento → pantalla</h2>
+<div class="tabla"><table>
+<thead>
+<tr>
+<th>RF</th>
+<th>Pantallas que lo materializan</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>RF-01</td>
+<td>P-04, P-05, P-02</td>
+</tr>
+<tr>
+<td>RF-02</td>
+<td>P-06</td>
+</tr>
+<tr>
+<td>RF-03</td>
+<td>P-07</td>
+</tr>
+<tr>
+<td>RF-04</td>
+<td>P-07, P-08, P-09</td>
+</tr>
+<tr>
+<td>RF-05</td>
+<td>P-07, P-08</td>
+</tr>
+<tr>
+<td>RF-06</td>
+<td>P-08</td>
+</tr>
+<tr>
+<td>RF-07</td>
+<td>P-09</td>
+</tr>
+<tr>
+<td>RF-08</td>
+<td>P-10, P-11, P-12</td>
+</tr>
+<tr>
+<td>RF-09</td>
+<td>P-11</td>
+</tr>
+<tr>
+<td>RF-10</td>
+<td>P-13</td>
+</tr>
+<tr>
+<td>RF-11</td>
+<td>P-14</td>
+</tr>
+</tbody></table></div>
+<hr>
+
+<p class="volver"><a href="#inicio">Volver al índice de anexos</a></p>
+</section>
+<section class="anexo tarjeta" id="anexo-I" aria-labelledby="titulo-I">
+<header class="anexo-cabecera"><span class="letra" aria-hidden="true">I</span><h1 id="titulo-I">Anexo I. Capturas del prototipo en Figma</h1></header>
+<p class="fuente">Fuente: repositorio kinestial-docs, <a href="https://github.com/Comprension-del-contexto-social/kinestial-docs/tree/main/figma">carpeta figma</a>.</p>
+<p>Pantallas exportadas del prototipo entregado en octubre de 2026. Entre comillas, el nombre del frame en Figma. Cada imagen se abre en tamaño completo al hacer clic.</p>
+<div class="galeria">
+<figure class="captura"><a href="img/figma/01-inicio-de-sesion.png" target="_blank" rel="noopener"><img src="img/figma/01-inicio-de-sesion.png" alt="P-01 Acceso (frame «Inicio de sesión»)" loading="lazy"></a><figcaption>Figura I.1. P-01 Acceso (frame «Inicio de sesión»).</figcaption></figure>
+<figure class="captura"><a href="img/figma/02-bienvenida-a-kinestial.png" target="_blank" rel="noopener"><img src="img/figma/02-bienvenida-a-kinestial.png" alt="Frame «Bienvenida a Kinestial»" loading="lazy"></a><figcaption>Figura I.2. Frame «Bienvenida a Kinestial».</figcaption></figure>
+<figure class="captura"><a href="img/figma/03-pacientes-inicio.png" target="_blank" rel="noopener"><img src="img/figma/03-pacientes-inicio.png" alt="P-03 Listado de pacientes (frame «Pacientes - Inicio»)" loading="lazy"></a><figcaption>Figura I.3. P-03 Listado de pacientes (frame «Pacientes - Inicio»).</figcaption></figure>
+<figure class="captura"><a href="img/figma/04-vista-nuevo-paciente-especialista.png" target="_blank" rel="noopener"><img src="img/figma/04-vista-nuevo-paciente-especialista.png" alt="P-04 Registro de paciente y consentimiento (frame «Vista Nuevo Paciente - Especialista»)" loading="lazy"></a><figcaption>Figura I.4. P-04 Registro de paciente y consentimiento (frame «Vista Nuevo Paciente - Especialista»).</figcaption></figure>
+<figure class="captura"><a href="img/figma/05-preparar-sesion-especialista.png" target="_blank" rel="noopener"><img src="img/figma/05-preparar-sesion-especialista.png" alt="P-06 Preparación, vinculación y calibración (frame «Preparar Sesión - Especialista»)" loading="lazy"></a><figcaption>Figura I.5. P-06 Preparación, vinculación y calibración (frame «Preparar Sesión - Especialista»).</figcaption></figure>
+<figure class="captura"><a href="img/figma/06-sesion-en-vivo.png" target="_blank" rel="noopener"><img src="img/figma/06-sesion-en-vivo.png" alt="P-07 Sesión en vivo (frame «Sesión en vivo»)" loading="lazy"></a><figcaption>Figura I.6. P-07 Sesión en vivo (frame «Sesión en vivo»).</figcaption></figure>
+<figure class="captura"><a href="img/figma/07-resumen-notas.png" target="_blank" rel="noopener"><img src="img/figma/07-resumen-notas.png" alt="Frame «Resumen - Notas»" loading="lazy"></a><figcaption>Figura I.7. Frame «Resumen - Notas».</figcaption></figure>
+<figure class="captura"><a href="img/figma/08-resumen-panel-paciente.png" target="_blank" rel="noopener"><img src="img/figma/08-resumen-panel-paciente.png" alt="P-11 Panel del paciente: Inicio (frame «Resumen - Panel Paciente»)" loading="lazy"></a><figcaption>Figura I.8. P-11 Panel del paciente: Inicio (frame «Resumen - Panel Paciente»).</figcaption></figure>
+<figure class="captura"><a href="img/figma/09-mi-progreso-panel-paciente.png" target="_blank" rel="noopener"><img src="img/figma/09-mi-progreso-panel-paciente.png" alt="P-12 Panel del paciente: Mi progreso (frame «Mi Progreso - Panel Paciente»)" loading="lazy"></a><figcaption>Figura I.9. P-12 Panel del paciente: Mi progreso (frame «Mi Progreso - Panel Paciente»).</figcaption></figure>
+<figure class="captura"><a href="img/figma/10-seleccion-de-especialistas.png" target="_blank" rel="noopener"><img src="img/figma/10-seleccion-de-especialistas.png" alt="P-13 Gestión de especialistas adyacentes (frame «Selección de especialistas»)" loading="lazy"></a><figcaption>Figura I.10. P-13 Gestión de especialistas adyacentes (frame «Selección de especialistas»).</figcaption></figure>
+</div>
+<h2>Pantallas fuera del alcance especificado</h2>
+<div class="galeria">
+<figure class="captura"><a href="img/figma/11-inicio-de-sesion-paciente-macbook-air.png" target="_blank" rel="noopener"><img src="img/figma/11-inicio-de-sesion-paciente-macbook-air.png" alt="Frame «Inicio de sesión paciente, MacBook Air»" loading="lazy"></a><figcaption>Figura I.11. Frame «Inicio de sesión paciente, MacBook Air».</figcaption></figure>
+<figure class="captura"><a href="img/figma/12-resumen-inicio.png" target="_blank" rel="noopener"><img src="img/figma/12-resumen-inicio.png" alt="Frame «Resumen - Inicio»" loading="lazy"></a><figcaption>Figura I.12. Frame «Resumen - Inicio».</figcaption></figure>
+<figure class="captura"><a href="img/figma/13-calendario-clinico.png" target="_blank" rel="noopener"><img src="img/figma/13-calendario-clinico.png" alt="Frame «Calendario clínico»" loading="lazy"></a><figcaption>Figura I.13. Frame «Calendario clínico».</figcaption></figure>
+<figure class="captura"><a href="img/figma/14-agendar-hora-clinica.png" target="_blank" rel="noopener"><img src="img/figma/14-agendar-hora-clinica.png" alt="Frame «Agendar hora clínica»" loading="lazy"></a><figcaption>Figura I.14. Frame «Agendar hora clínica».</figcaption></figure>
+<figure class="captura"><a href="img/figma/15-mis-sesiones-panel-paciente.png" target="_blank" rel="noopener"><img src="img/figma/15-mis-sesiones-panel-paciente.png" alt="Frame «Mis sesiones - Panel Paciente»" loading="lazy"></a><figcaption>Figura I.15. Frame «Mis sesiones - Panel Paciente».</figcaption></figure>
+</div>
+
+<p class="volver"><a href="#inicio">Volver al índice de anexos</a></p>
+</section>
+<section class="anexo tarjeta" id="anexo-J" aria-labelledby="titulo-J">
+<header class="anexo-cabecera"><span class="letra" aria-hidden="true">J</span><h1 id="titulo-J">Anexo J. Registro de decisiones</h1></header>
+<p class="fuente">Fuente: repositorio kinestial-docs, <a href="https://github.com/Comprension-del-contexto-social/kinestial-docs/blob/main/decisiones.md">decisiones.md</a>.</p>
+<div class="doc"><h1>Kinestial: Cambios tras la validación con la contraparte</h1>
+<p><strong>Reunión:</strong> 5 de octubre de 2026. <strong>Emitido:</strong> 9 de octubre
+Lista de cambios y decisiones ya tomadas. El detalle está en el acta de la reunión (<code>actas/2026-10-05-acta-contraparte.md</code>).</p>
+<hr>
+<h2>1. Lo que cambia en la arquitectura</h2>
+<ol>
+<li><strong>La cámara pasa a ser el instrumento principal de medición.</strong> Estimación de poses (MediaPipe o YOLO). La contraparte dijo que para medir el ángulo articular la cámara es necesaria, no opcional.</li>
+<li><strong>El acelerómetro se conserva y cambia de rol.</strong> Pasa a medir velocidad, tiempo y detección de movimiento. Cámara = ángulo. Acelerómetro = velocidad. Complementarios.</li>
+<li><strong>La cámara es del especialista; el acelerómetro es del paciente.</strong> El equipamiento de cámara es responsabilidad del centro.</li>
+<li><strong>Opciones de cámara, de menor a mayor costo:</strong> teléfono transmitiendo por wifi → webcam con cable → trípode con soporte e iluminación → cámara de profundidad.</li>
+<li><strong>Hace falta un middleware.</strong> El sensor no se conecta directo a una web. Hay que construir el puente.</li>
+<li><strong>Procesar lo máximo posible en el dispositivo</strong>, enviar telemetría. Pero conservar los datos crudos igual.</li>
+<li><strong>Se compara contra un esqueleto base</strong> que representa el objetivo. La diferencia entre la pose observada y ese esqueleto es la métrica.</li>
+<li><strong>Adiós 3D. Adiós Three.js.</strong> El movimiento por articulación es 2D. Incluso el hombro, que es rotativo, se mide y representa en dos dimensiones. Opcional: 2.5D desde la vista de cámara.</li>
+<li><strong>La latencia deja de ser crítica.</strong> Nadie mira la pantalla durante el ejercicio: ni el especialista, que está guiando, ni el paciente, que está ejecutando. Los 500 ms son un techo pesimista.</li>
+</ol>
+<h2>2. Lo que cambia en el modelo de datos</h2>
+<ol start="10">
+<li><strong>La relación entre especialista y paciente pasa a ser de muchos a muchos.</strong> Por reemplazos, equipos interdisciplinarios y especialistas complementarios.</li>
+<li><strong>Estructura acordada:</strong> cada paciente tiene <strong>un especialista encargado</strong> (1:1). El encargado tiene <strong>especialistas adyacentes</strong> asociados. Los adyacentes ven a los pacientes del encargado.</li>
+<li><strong>Toda configuración clínica registra quién la estableció y cuándo.</strong></li>
+<li><strong>Aviso entre especialistas:</strong> si alguien cambia una configuración, los demás quedan notificados y pueden pedir corrección.</li>
+<li><strong>Aislamiento entre instituciones:</strong> notas, avances, movimiento y datos guardados no se comparten entre instituciones. La única salida es un informe exportable que genera manualmente el profesional.</li>
+<li><strong>Terminología: &quot;especialista&quot;, no &quot;kinesiólogo&quot;.</strong> En modelo y requerimientos. En la vista del paciente se usa la profesión concreta de quien escribe.</li>
+<li><strong>Notas multiprofesional:</strong> cada especialista puede crear notas para el paciente, <strong>aisladas o adheridas a la nota del encargado</strong>, siempre rotuladas con su especialidad.</li>
+</ol>
+<h2>3. Decisiones tomadas</h2>
+<div class="tabla"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>Decisión</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>D1</td>
+<td><strong>El centro del producto se desplaza a la revisión posterior.</strong> La sesión en vivo deja de ser la pantalla insignia y pasa a ser instrumento de captura. El visualizador existe para explicarle después al paciente dónde estuvo la dificultad y a qué rango hay que llegar.</td>
+</tr>
+<tr>
+<td>D2</td>
+<td><strong>Uso secundario de datos: fuera de alcance</strong> para el prototipo y la validación de la propuesta.</td>
+</tr>
+<tr>
+<td>D3</td>
+<td><strong>Margen de error: se baja a ±5°</strong>, ajustable según qué tan bien funcione el estimador de pose. No más de ±5°.</td>
+</tr>
+<tr>
+<td>D4</td>
+<td><strong>Equipo interdisciplinario: resuelto vía notas.</strong> Cada profesional aporta notas al paciente, aisladas o adheridas a las del encargado, identificadas por especialidad.</td>
+</tr>
+<tr>
+<td>D5</td>
+<td><strong>Parámetros de trazabilidad:</strong> los define el modelo de datos.</td>
+</tr>
+<tr>
+<td>D6</td>
+<td><strong>RNF-05: dos minutos</strong> para configurar e iniciar sesión.</td>
+</tr>
+<tr>
+<td>D7</td>
+<td><strong>El acelerómetro se conserva.</strong> El enunciado lo pide explícitamente y cumple el propósito de medir velocidad y tiempo.</td>
+</tr>
+<tr>
+<td>D8</td>
+<td><strong>No se almacena video.</strong> El sistema guarda la serie de puntos corporales y la reconstrucción geométrica derivada: segmentos, vértices y ángulos, sin imagen de la persona.</td>
+</tr>
+</tbody></table></div>
+<h2>4. Requerimientos reescritos</h2>
+<p>Los cambios de esta sección ya están aplicados en <code>requerimientos.md</code>, que es la fuente de verdad vigente.</p>
+<div class="tabla"><table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Qué cambió</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>RF-01</strong></td>
+<td>Aislamiento entre instituciones, no solo entre pacientes; credencial de activación de un solo uso</td>
+</tr>
+<tr>
+<td><strong>RF-02</strong></td>
+<td>El rango objetivo es el <strong>criterio de alta</strong>; se vincula el dispositivo de captura y se calibran ambos instrumentos</td>
+</tr>
+<tr>
+<td><strong>RF-08</strong></td>
+<td>Las notas pueden provenir de varios especialistas, aisladas o adheridas a la del encargado, con la especialidad del autor</td>
+</tr>
+<tr>
+<td><strong>RF-09</strong></td>
+<td>Deja de ser &quot;constancia&quot;: pasa a ser <strong>indicador de adherencia al tratamiento</strong></td>
+</tr>
+<tr>
+<td><strong>RF-10</strong></td>
+<td>Nuevo: asignar y revocar especialistas adyacentes</td>
+</tr>
+<tr>
+<td><strong>RF-11</strong></td>
+<td>Nuevo: notificar a los especialistas vinculados la modificación de la configuración clínica</td>
+</tr>
+<tr>
+<td><strong>RNF-01</strong></td>
+<td>Margen de error <strong>±5°</strong> en lugar de ±10°</td>
+</tr>
+<tr>
+<td><strong>RNF-02</strong></td>
+<td>500 ms como techo, declarando que la latencia no es restricción crítica</td>
+</tr>
+<tr>
+<td><strong>RNF-03</strong></td>
+<td>Absorbe el aislamiento multiinstitución y la cláusula de no almacenamiento de video</td>
+</tr>
+<tr>
+<td><strong>RNF-04</strong></td>
+<td>Representación <strong>2D sin WebGL</strong></td>
+</tr>
+<tr>
+<td><strong>RNF-08</strong></td>
+<td>Autoría de la configuración y notificación a los demás especialistas</td>
+</tr>
+</tbody></table></div>
+<h2>5. Dos consecuencias que hay que mirar</h2>
+<p><strong>El cambio a ±5° arregla un problema que teníamos.</strong> Con ±10°, las diferencias entre sesiones consecutivas (del orden de 2 a 8 grados) caían todas bajo el cambio mínimo detectable, y el historial se llenaba de &quot;sin cambio detectable&quot;. Con ±5° buena parte de esas variaciones pasa a ser reportable. El chip &quot;sin cambio detectable&quot; sigue existiendo y sigue siendo necesario, pero deja de ser el estado permanente del sistema.</p>
+<p><strong>Las notas multiprofesional cambian el panel del paciente.</strong> Hasta ahora el panel mostraba una nota, de una persona. Ahora puede mostrar varias, de especialidades distintas, algunas adheridas a otras. Lo razonable es que la del encargado quede arriba y las adyacentes aparezcan asociadas a ella, cada una con su especialidad visible.</p>
+<hr>
+<h2>Lo que NO cambió</h2>
+<p>El encuadre del problema, el modelo de negocio y de cuentas, la postura de no interpretación, la protección de datos y la eficiencia clínica pasaron sin observaciones. El problema sigue siendo general de traumatismos, no el oncológico, que es de otro grupo; ya hubo una confusión previa al respecto.</p>
+</div>
+<p class="volver"><a href="#inicio">Volver al índice de anexos</a></p>
+</section>
+</main>
+</div>
+<footer>Kinestial, ICC710 Comprensión del Contexto Social, UFRO 2026. Generado desde <a href="https://github.com/Comprension-del-contexto-social/kinestial-docs/tree/4b7f245">kinestial-docs, versión 4b7f245</a>.</footer>
+</body>
+</html>
